@@ -1,5 +1,106 @@
 [
   {
+    "id": "e27fe0404be33902",
+    "agency_id": "rda",
+    "title": "농산물소득조사 50년, 데이터로 여는 농업경영의 미래",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792089",
+    "published": "2026-12-03",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "농촌진흥청  (  청장 이승돈  )  은 농산물소득조사  50  주년을 기념해  12  월  2  일  오후  2  시 국회의원회관 제  2  세미나실에서  '  농산물소득조사  50  주년 기념 국회  정책토론회  '  를 개최했다  .  윤준병  ·  문금주  ·  임미애  ... 2026-12-03 농촌진흥청",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "데이터"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-03T12:56:57+09:00",
+    "topics": [
+      "data",
+      "public"
+    ],
+    "primary_topic": "data",
+    "newsId": "156792089"
+  },
+  {
+    "id": "3311a89454455c37",
+    "agency_id": "msit",
+    "title": "[관계부처 합동] 모두가 인공지능의 혜택을 누리고 있는가? 제2회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792094",
+    "published": "2026-12-03",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "-  국가인공지능전략위  ,  과기정통부  , 12  월  3  일 제  2  회  ｢  인공지능 쟁점 공론화 시민토론회  ｣  개최  -  - 100  명의 시민토론단과 민간 전문가  ,  관계기관 등이 함께  우리 사회의 인공지능 혜택 격차와 공정한 확산 방안을 논의  - 2026-12-03 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-03T12:56:57+09:00",
+    "topics": [
+      "public"
+    ],
+    "primary_topic": "public",
+    "newsId": "156792094"
+  },
+  {
+    "id": "2e143b8a37f8c39d",
+    "agency_id": "molit",
+    "title": "'26년 스마트도시 '인증' 경남 김해, 서울 서초 등 8개 도시 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792125",
+    "published": "2026-12-03",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "'26년 스마트도시 '인증' 경남 김해, 서울 서초 등 8개 도시 선정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. 2026-12-03 국토교통부",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "스마트도시"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-03T12:56:57+09:00",
+    "topics": [
+      "smartcity"
+    ],
+    "primary_topic": "smartcity",
+    "newsId": "156792125"
+  },
+  {
+    "id": "0729e19cf4e591cf",
+    "agency_id": "motie",
+    "title": "AI 로봇 '데이터 병목' 뚫는다...상생형 데이터 팩토리 개소· 全주기 로봇데이터 전략 시동",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792110",
+    "published": "2026-12-03",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "AI  로봇  '  데이터 병목  '  뚫는다  ...  상생형 데이터 팩토리 개소  ·  全  주기 로봇데이터 전략 시동  LG  전자  -  스타트업 손잡은  「  상생형 로봇 데이터팩토리  」  개소  ,  4  년간  6  만 시간 로봇 동작 데이터 양산  ·  산학연 등... 2026-12-03 산업통상부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "로봇",
+      "데이터"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-03T12:56:57+09:00",
+    "topics": [
+      "physical",
+      "startup",
+      "data"
+    ],
+    "primary_topic": "physical",
+    "newsId": "156792110"
+  },
+  {
     "id": "e7821e77a41bcea9",
     "agency_id": "nfa",
     "title": "소방청, 「2026년 119빅데이터 분석 및 시각화」 사업 완료… 연말부터 현장 본격 활용",
