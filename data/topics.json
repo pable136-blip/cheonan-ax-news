@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:27:15+00:00",
+  "updated": "2026-12-04T11:19:14+00:00",
   "topics": [
     {
       "id": "genai",
@@ -162,7 +162,7 @@
       "other": 8
     },
     "msit": {
-      "genai": 15,
+      "genai": 16,
       "agent": 13,
       "physical": 30,
       "industry": 44,
@@ -173,7 +173,7 @@
       "talent": 84,
       "law": 49,
       "security": 31,
-      "public": 41,
+      "public": 42,
       "diplomacy": 44,
       "other": 28
     },
@@ -381,7 +381,7 @@
       "talent": 2,
       "law": 2,
       "security": 1,
-      "public": 1,
+      "public": 2,
       "diplomacy": 1,
       "other": 0
     },
@@ -895,7 +895,7 @@
       "security": 4,
       "public": 4,
       "diplomacy": 2,
-      "other": 4
+      "other": 5
     },
     "pipc": {
       "genai": 0,
@@ -995,7 +995,7 @@
     }
   },
   "totals": {
-    "genai": 71,
+    "genai": 72,
     "agent": 49,
     "physical": 176,
     "industry": 246,
@@ -1006,9 +1006,9 @@
     "talent": 450,
     "law": 212,
     "security": 167,
-    "public": 307,
+    "public": 309,
     "diplomacy": 223,
-    "other": 148
+    "other": 149
   },
   "quarters": {
     "2025-Q3": {
@@ -1097,18 +1097,18 @@
       "smartcity": 4,
       "talent": 73,
       "data": 44,
-      "other": 69,
+      "other": 70,
       "security": 39,
       "industry": 56,
-      "public": 41,
+      "public": 43,
       "agent": 12,
-      "genai": 17,
+      "genai": 18,
       "law": 10,
       "infra": 10,
       "startup": 5
     }
   },
-  "newsTotal": 2660,
+  "newsTotal": 2664,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
