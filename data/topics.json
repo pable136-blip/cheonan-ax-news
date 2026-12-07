@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:43:16+00:00",
+  "updated": "2026-12-07T03:50:58+00:00",
   "topics": [
     {
       "id": "genai",
@@ -159,7 +159,7 @@
       "security": 6,
       "public": 8,
       "diplomacy": 12,
-      "other": 8
+      "other": 9
     },
     "msit": {
       "genai": 16,
@@ -175,7 +175,7 @@
       "security": 31,
       "public": 42,
       "diplomacy": 44,
-      "other": 28
+      "other": 29
     },
     "mois": {
       "genai": 1,
@@ -186,9 +186,9 @@
       "infra": 4,
       "smartcity": 0,
       "startup": 11,
-      "talent": 16,
+      "talent": 18,
       "law": 5,
-      "security": 24,
+      "security": 25,
       "public": 50,
       "diplomacy": 15,
       "other": 2
@@ -218,7 +218,7 @@
       "infra": 0,
       "smartcity": 0,
       "startup": 1,
-      "talent": 4,
+      "talent": 5,
       "law": 0,
       "security": 2,
       "public": 1,
@@ -287,7 +287,7 @@
       "security": 1,
       "public": 1,
       "diplomacy": 1,
-      "other": 4
+      "other": 5
     },
     "opc": {
       "genai": 0,
@@ -410,7 +410,7 @@
       "infra": 1,
       "smartcity": 0,
       "startup": 2,
-      "talent": 16,
+      "talent": 17,
       "law": 6,
       "security": 3,
       "public": 36,
@@ -1003,12 +1003,12 @@
     "infra": 147,
     "smartcity": 20,
     "startup": 204,
-    "talent": 450,
+    "talent": 454,
     "law": 212,
-    "security": 167,
+    "security": 168,
     "public": 309,
     "diplomacy": 223,
-    "other": 149
+    "other": 152
   },
   "quarters": {
     "2025-Q3": {
@@ -1095,10 +1095,10 @@
       "diplomacy": 17,
       "physical": 49,
       "smartcity": 4,
-      "talent": 73,
+      "talent": 77,
       "data": 44,
-      "other": 70,
-      "security": 39,
+      "other": 73,
+      "security": 40,
       "industry": 56,
       "public": 43,
       "agent": 12,
@@ -1108,10 +1108,10 @@
       "startup": 5
     }
   },
-  "newsTotal": 2664,
+  "newsTotal": 2672,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
-    "count": 450
+    "count": 454
   }
 }
