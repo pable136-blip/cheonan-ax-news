@@ -54,6 +54,31 @@
     "newsId": "156792560"
   },
   {
+    "id": "c8990ef0dbaae63d",
+    "agency_id": "nda",
+    "title": "국가데이터처, 2026년 적극행정 우수공무원 및 우수부서 포상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792580",
+    "published": "2026-12-07",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "o 국가데이터처는 12월 7일(월) 「2026년 적극행정 우수공무원 및 우수부서」시상식을 개최하였다.  o 이번 시상식에서는 적극행정 우수공무원으로 최우수 3명, 우수 7명, 장려 2명 등 총 12명이 선정되어 표창을 받았다.  특히 우수 사례로 선정된 주요 내용은 다음과 같다.  〔우수공무원 주요 사례... 2026-12-07 국가데이터처",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "데이터"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-08T00:29:18+09:00",
+    "topics": [
+      "data",
+      "public"
+    ],
+    "primary_topic": "data",
+    "newsId": "156792580"
+  },
+  {
     "id": "c66aab4d431c3dd0",
     "agency_id": "msit",
     "title": "류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담",
@@ -76,6 +101,30 @@
     ],
     "primary_topic": "other",
     "newsId": "156792530"
+  },
+  {
+    "id": "875157be7e7c26ff",
+    "agency_id": "mofe",
+    "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792619",
+    "published": "2026-12-07",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "재정경제부는 공공기관 채용시험에서 발생할 수 있는 AI 기술 악용 부정행위에 대응하기 위해  부정행위 방지 가이드라인을 배포하고, 경영평가 반영, 인력증원 검토, 제도개선 등 후속대책을  추진할 예정입니다.  * 자세한 내용은 보도자료를 참조 바랍니다.  문의. 재정경제부 공공정책국 공공윤리정책과 홍혁준... 2026-12-07 재정경제부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-08T00:29:18+09:00",
+    "topics": [
+      "law"
+    ],
+    "primary_topic": "law",
+    "newsId": "156792619"
   },
   {
     "id": "6807e14e6fb9027e",
@@ -156,6 +205,32 @@
     ],
     "primary_topic": "talent",
     "newsId": "156792489"
+  },
+  {
+    "id": "1bf84d175d3fb935",
+    "agency_id": "msit",
+    "title": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792608",
+    "published": "2026-12-07",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "-  창업경진대회 경쟁률 전년 대비 약  2  배 상승  ···  연안 안전 관제  '  섬루션  '·  맞춤형 돌봄 지도  'C.O.S'  등  14  개 팀 시상  -  외국인 민원 다국어 지원  ·  금융사기 피해구제  · ... 2026-12-07 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-08T00:29:18+09:00",
+    "topics": [
+      "talent",
+      "industry",
+      "startup"
+    ],
+    "primary_topic": "talent",
+    "newsId": "156792608"
   },
   {
     "id": "138686f2f9396541",
