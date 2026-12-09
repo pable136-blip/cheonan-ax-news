@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:03:21+00:00",
+  "updated": "2026-12-09T18:05:50+00:00",
   "topics": [
     {
       "id": "genai",
@@ -172,7 +172,7 @@
       "startup": 66,
       "talent": 85,
       "law": 49,
-      "security": 31,
+      "security": 32,
       "public": 42,
       "diplomacy": 45,
       "other": 31
@@ -298,7 +298,7 @@
       "infra": 0,
       "smartcity": 0,
       "startup": 0,
-      "talent": 1,
+      "talent": 2,
       "law": 3,
       "security": 1,
       "public": 9,
@@ -891,7 +891,7 @@
       "smartcity": 0,
       "startup": 1,
       "talent": 7,
-      "law": 9,
+      "law": 10,
       "security": 4,
       "public": 4,
       "diplomacy": 2,
@@ -1003,9 +1003,9 @@
     "infra": 147,
     "smartcity": 20,
     "startup": 204,
-    "talent": 457,
-    "law": 214,
-    "security": 169,
+    "talent": 458,
+    "law": 215,
+    "security": 170,
     "public": 311,
     "diplomacy": 224,
     "other": 154
@@ -1095,23 +1095,23 @@
       "diplomacy": 18,
       "physical": 51,
       "smartcity": 4,
-      "talent": 80,
+      "talent": 81,
       "data": 49,
       "other": 75,
-      "security": 41,
+      "security": 42,
       "industry": 60,
       "public": 45,
       "agent": 12,
       "genai": 19,
-      "law": 12,
+      "law": 13,
       "infra": 10,
       "startup": 5
     }
   },
-  "newsTotal": 2695,
+  "newsTotal": 2698,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
-    "count": 457
+    "count": 458
   }
 }
