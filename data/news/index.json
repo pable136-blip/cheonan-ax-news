@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:05:50+00:00",
+  "updated": "2026-12-10T10:38:19+00:00",
   "months": [
     "2025-07",
     "2025-08",
@@ -20,24 +20,24 @@
     "2026-11",
     "2026-12"
   ],
-  "total": 2698,
+  "total": 2717,
   "byAgency": {
-    "mois": 154,
+    "mois": 155,
     "mofe": 63,
-    "motie": 175,
-    "msit": 557,
+    "motie": 176,
+    "msit": 561,
     "mafra": 65,
     "molit": 71,
-    "moel": 146,
+    "moel": 147,
     "mss": 86,
     "mcst": 39,
     "mohw": 101,
     "mnd": 29,
     "fsc": 36,
-    "opc": 33,
+    "opc": 34,
     "moee": 62,
     "mofa": 43,
-    "moe": 81,
+    "moe": 82,
     "moleg": 19,
     "moip": 89,
     "mfds": 37,
@@ -45,8 +45,8 @@
     "saemangeum": 18,
     "kasa": 13,
     "rda": 74,
-    "kcs": 24,
-    "kdca": 21,
+    "kcs": 26,
+    "kdca": 22,
     "nda": 36,
     "naic": 117,
     "kcg": 10,
@@ -56,13 +56,13 @@
     "mpm": 17,
     "pps": 57,
     "npa": 19,
-    "kcc": 39,
-    "nfa": 23,
+    "kcc": 42,
+    "nfa": 24,
     "mou": 3,
     "paasp": 5,
     "nts": 9,
     "moj": 10,
-    "mof": 31,
+    "mof": 33,
     "mogef": 17,
     "dapa": 10,
     "eslc": 6,
@@ -75,10 +75,11 @@
     "mpva": 3,
     "nedu": 2,
     "cheonan": 88,
-    "oka": 1
+    "oka": 1,
+    "ccrc": 1
   },
   "byTier": {
-    "tier1": 2327,
-    "accepted": 371
+    "tier1": 2343,
+    "accepted": 374
   }
 }
