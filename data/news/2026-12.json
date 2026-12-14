@@ -1,5 +1,535 @@
 [
   {
+    "id": "ff9d8e8ddae102be",
+    "agency_id": "moip",
+    "title": "의료기기 특허 10년간 48.5%↑, 인공지능 기반 맞춤형 서비스 '대세'",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793583",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "의료기기 특허 10년간 48.5%↑,  인공지능 기반 맞춤형 서비스 '대세'  - 국내 의료기기 특허출원 10년간 48.5% 증가, 의료정보기기 최다(15.9%) -  - 중소기업·개인 특허출원 51%, 다출원 1위는 삼성전자 -  지식재산처(처장 김용선)는 최근 10년간('16~'25) 국... 2026-12-14 지식재산처",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "industry",
+      "public"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156793583"
+  },
+  {
+    "id": "fdecee0f4cdb2984",
+    "agency_id": "msit",
+    "title": "데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793677",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "-  데이터  ·  클라우드가 만드는 인공지능  ,  인공지능이 이끄는 혁신을 주제로  3  일간 진행  -  -  클라우드  ·  데이터 산업 성과 공유  ,  기술  ·  산업 동향 조망 및 유공자 포상 등  - 2026-12-14 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "데이터"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "infra",
+      "data"
+    ],
+    "primary_topic": "infra",
+    "newsId": "156793677"
+  },
+  {
+    "id": "ec04f6a9f29b1521",
+    "agency_id": "mois",
+    "title": "인공지능(AI) 시대 필수 경쟁력, 공공데이터",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793647",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 12월 15일(화), 2026년 공공데이터 품질인증 획득 64개 기관, 인증서 수여  - 최우수 46개·우수 18개 기관 선정 및 한국지역난방공사 등 5개 기관 5년 연속 인증 획득  행정안전부  (  장관 윤호중  )  는  12  월  15  일  (  화  ),  서울 한국광고문화회... 2026-12-14 행정안전부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "AI",
+      "데이터"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "security",
+      "data",
+      "public"
+    ],
+    "primary_topic": "security",
+    "newsId": "156793647"
+  },
+  {
+    "id": "ebc870864b18df20",
+    "agency_id": "motie",
+    "title": "공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793640",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "공장은  AI  를  , AI  는 투자를 만나다  …  판교서 기술  ·  제조  ·VC  묶은  M.AX  컨퍼런스  성우하이텍  ·  오성철강사 제조  AI  사례 및  '27  년  M.AX  핵심사업 소개  -  제조  -AI  기업 매칭에  VC  투자 상... 2026-12-14 산업통상부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "AX"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "industry",
+      "startup"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156793640"
+  },
+  {
+    "id": "dae44c196ee4869e",
+    "agency_id": "pipc",
+    "title": "개인정보보호위원회, 인공지능 시대 학생 맞춤형 개인정보 보호 교육 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793582",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 초·중·고 학생의 눈높이와 디지털 이용특성을 반영한 맞춤형 교육 콘텐츠 배포  - 생성형 인공지능·다크패턴 등 디지털 환경 변화에 대응하는 체험·실천 중심 교육 강화    개인정보보호위원회(위원장 송경희, 이하 '개인정보위')는 초·중&m... 2026-12-14 개인정보보호위원회",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "genai",
+      "talent"
+    ],
+    "primary_topic": "genai",
+    "newsId": "156793582"
+  },
+  {
+    "id": "b2fd680c8ad93567",
+    "agency_id": "msit",
+    "title": "국민과 함께 만들어 가는 '모두의 AI'(약칭 \"모두 아이\")가 여러분의 일상에 찾아옵니다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793650",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "과기정통부가 SKT·카카오·KT와 함께 '모두의 AI'를 출시해 국민 누구나 앱·웹·전화 등 다양한 채널로 AI 서비스를 이용하도록 하고, 국민체험단 운영으로 서비스 개선에 반영하겠다고 밝혔습니다. 2026-12-14 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "public"
+    ],
+    "primary_topic": "public",
+    "newsId": "156793650"
+  },
+  {
+    "id": "aebede435128a607",
+    "agency_id": "msit",
+    "title": "감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793511",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "-  류제명  제  2  차관  ,  인공지능  ·  가상 모형 기반 감염병 관리시스템 실증 현장 방문  -  -  인공지능으로 공기 중 바이러스와 환자 위험도를 분석하고  가상 모형으로 병실 공조를 최적 설계  -  -  실험실의 기술을 현장에 적용  …  국민 체감 인공지능 전환 가속화 ... 2026-12-14 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "security",
+      "data"
+    ],
+    "primary_topic": "security",
+    "newsId": "156793511"
+  },
+  {
+    "id": "a880b42b383a8773",
+    "agency_id": "msit",
+    "title": "국민 아이디어, 과학관 인공지능이 되다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793686",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "국립중앙과학관  ,  대화형  '  인공지능 전시 해설사  (  사이언스톡 인공지능  )'  시범 운영  -  -  「  AI Hack Camp 2026  」  수상작이 실제 과학관 서비스로  ,  국민의 아이디어가 현장으로  - 2026-12-14 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "public"
+    ],
+    "primary_topic": "public",
+    "newsId": "156793686"
+  },
+  {
+    "id": "a76f4be041cccf50",
+    "agency_id": "moel",
+    "title": "노사발전재단, 'AI 윤리 준수기관 확인마크' 획득",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793570",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 노동 존중, 노사 상생 등 공정하고 포용적인 AI 사업 추진  - 고용노동부 산하 기타공공기관 중 첫 번째로 획득  - 'AI 윤리 7대 원칙' 선포, 전직원 AI 윤리 교육  노사발전재단(사무총장 박종필)은 한국지능정보사회진흥원(NIA)으로부터 'AI 윤리 준수기관 확인 마크'를 받았다고 밝혔다. ... 2026-12-14 고용노동부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "talent",
+      "law"
+    ],
+    "primary_topic": "talent",
+    "newsId": "156793570"
+  },
+  {
+    "id": "a28acf270c8f1474",
+    "agency_id": "msit",
+    "title": "국민 아이디어, 과학관 인공지능이 되다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793692",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 국립중앙과학관  ,  대화형  '  인공지능 전시 해설사  (  사이언스톡 인공지능  )'  시범 운영  -  -  「  AI Hack Camp 2026  」  수상작이 실제 과학관 서비스로  ,  국민의 아이디어가 현장으로  - 2026-12-14 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "public"
+    ],
+    "primary_topic": "public",
+    "newsId": "156793692"
+  },
+  {
+    "id": "9c55273f81c7243b",
+    "agency_id": "moel",
+    "title": "한국산업인력공단, 인공지능 정책확산 행정안전부 장관 표창 수상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793571",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 인공지능(AI) 기반 디지털 전환 선도 및 전문인력 양성, 인공지능(AI) 생태계 확산 공로 인정  - 직원이 직접 인공지능(AI) 업무도구 50건 개발, 연간 업무시간 2만 시간 절감  한국산업인력공단(이사장 이병훈, 이하 '공단')은 12일 서강대학교(서울 마포구)에서 열린 「청년·서... 2026-12-14 고용노동부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "talent",
+      "security",
+      "public"
+    ],
+    "primary_topic": "talent",
+    "newsId": "156793571"
+  },
+  {
+    "id": "86d23e14ef0168da",
+    "agency_id": "moel",
+    "title": "폴리텍대학, '피지컬 인공지능(AI) 센터가 여는 직업교육의 미래' 포럼 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793672",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 학계·기업·공공기관 전문가 한자리…현장이 요구하는 피지컬 AI 인재상 모색  - 피지컬 인공지능(AI) 센터 거점으로 재학생·재직자 함께하는 교육 모델 제안  한국폴리텍대학(이사장 이철수)은 14일 서울정수캠퍼스 학생회관 대강당에서 '피지컬 A... 2026-12-14 고용노동부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "talent",
+      "industry"
+    ],
+    "primary_topic": "talent",
+    "newsId": "156793672"
+  },
+  {
+    "id": "8399ec465fee9b28",
+    "agency_id": "acrc",
+    "title": "\"인공지능(AI) 기반 리더십으로 국민 권익구제와 부패방지 강화한다\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793513",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "\"  인공지능  (AI)  기반 리더십으로 국민  권익구제와 부패방지 강화한다  \"  -  국민권익위  ,  팀장  ·  과장급 이상 관리자  대상 인공지능  (AI)  교육 실시  -  국민권익구제  ·  부패방지 등 국민권익위 정책의  인공지능  (  AI)  대전환 본격화 ... 2026-12-14 국민권익위원회",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "talent"
+    ],
+    "primary_topic": "talent",
+    "newsId": "156793513"
+  },
+  {
+    "id": "80975217629545ac",
+    "agency_id": "mcst",
+    "title": "인공지능 시대에 달라질 2027년 문화와 경제, 미래 전망한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793509",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "인공지능 시대에 달라질 2027년 문화와 경제, 미래 전망한다 관련 보도자료 내용입니다.  자세한 사항은 붙임파일([1214]문체부보도자료-2027 전망대회 개최.pdf)을 참고하시기 바랍니다. 2026-12-14 문화체육관광부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "other"
+    ],
+    "primary_topic": "other",
+    "newsId": "156793509"
+  },
+  {
+    "id": "6d27582d9470e49f",
+    "agency_id": "pps",
+    "title": "직원이 직접 만든 AI… 조달업무 혁신을 이끈다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793544",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "직원이 직접 만든 AI… 조달업무 혁신을 이끈다  - 조달청, 제2회 AI 직접 개발 TF 시연회 개최… AI 서비스 7종 공개  - 계약·심사부터 법령 검토까지 AI 활용으로 업무 전문성 및 효율성 강화  - AI 개발 참여 직원 포상 및 우수 개발 직원 표창을 통... 2026-12-14 조달청",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "public",
+      "law"
+    ],
+    "primary_topic": "public",
+    "newsId": "156793544"
+  },
+  {
+    "id": "60d9ff4437749c98",
+    "agency_id": "cheonan",
+    "title": "천안시, 어르신 심리케어 AI 실증…스마트 통합돌봄망 구축 첫걸음",
+    "url": "https://www.cheonan.go.kr/bbs/BBSMSTR_000000000030/view.do?nttId=B000000518002Ws7jD2",
+    "published": "2026-12-14",
+    "source": "천안시 보도자료",
+    "collector": "cheonan",
+    "source_domain": "www.cheonan.go.kr",
+    "snippet": "천안시는 급증하는 돌봄 수요에 대응하고 인공지능(AI) 기술을 활용한 스마트 통합돌봄 체계를 구축하기 위해 어르신 심리케어 AI 실증사업을 추진하고 있다고 14일 밝혔다.",
+    "subtitle": "복지부 AI 지원사업 연계…어르신 29명 대상 155회 전화 상담",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:10:42+09:00",
+    "topics": [
+      "security",
+      "public",
+      "diplomacy"
+    ],
+    "primary_topic": "security",
+    "dept": "통합돌봄팀",
+    "nttId": "B000000518002Ws7jD2"
+  },
+  {
+    "id": "525d87b2736f7343",
+    "agency_id": "mofa",
+    "title": "'중남미 AI·디지털정부 민관사절단' 파견 콜롬비아·멕시코와 공공 인공지능(AI) 협력 확대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793522",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "외교부와 행정안전부는 12월 13일(일)부터 12월 20일(일)까지 콜롬비아와 멕시코에 김민재 행정안전부 차관을 단장으로 '중남미 AI·디지털정부 민관협력사절단'을 파견한다. 이번 사절단에는 외교부, 행정안전부, 한국지능정보사회진흥원(NIA), 국가권익위원회, 대한무역투자진흥공사(KOTRA)... 2026-12-14 외교부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "startup",
+      "security",
+      "public"
+    ],
+    "primary_topic": "startup",
+    "newsId": "156793522"
+  },
+  {
+    "id": "2a15a765e877a9f2",
+    "agency_id": "mois",
+    "title": "'중남미 AI·디지털정부 민관사절단' 파견 콜롬비아·멕시코와 공공 인공지능(AI) 협력 확대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793528",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- 우리 정상 멕시코 방문(26년 9월) 계기로 채택된 「2026-2030 한-멕시코 공동행동계획」 이행  - 인공지능(AI) 의료·반도체·신원인증 분야 우리 기업의 중남미 진출 지원  【관련 국정과제】 121. 경제 안보·통상 위기 극복을 위한 경제외교 역량 강화 ... 2026-12-14 행정안전부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "industry",
+      "public"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156793528"
+  },
+  {
+    "id": "26b1387efee765b6",
+    "agency_id": "mohw",
+    "title": "병원 넘어 가정과 지역사회로, 국립재활원, 「2026 재활로봇 심포지엄」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793542",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "병원 넘어 가정과 지역사회로, 국립재활원, 「2026 재활로봇 심포지엄」 개최  - 산·학·연·병 연구자 모여 재활로봇 중개연구 성과 공유 및 현장 확산 방안 논의 -  국립재활원(원장 김동아)은 12월 14일(월) 대한상공회의소 의원회의실(서울 중구)에서 「2026... 2026-12-14 보건복지부",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "로봇"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "physical"
+    ],
+    "primary_topic": "physical",
+    "newsId": "156793542"
+  },
+  {
+    "id": "18bfc00c72720548",
+    "agency_id": "mfds",
+    "title": "식약처장, 'AI 식육 이물검출기' 실증 현장 방문 및 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793670",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "식약처장, 'AI 식육 이물검출기' 실증 현장 방문 및 간담회 개최 2026-12-14 식품의약품안전처",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "other"
+    ],
+    "primary_topic": "other",
+    "newsId": "156793670"
+  },
+  {
+    "id": "1027b25d7758a0ef",
+    "agency_id": "mfds",
+    "title": "[보도참고] 식약처, AI 활용 의약품 개발 돕는 가이드라인 제정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793507",
+    "published": "2026-12-14",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "[보도참고] 식약처, AI 활용 의약품 개발 돕는 가이드라인 제정 2026-12-14 식품의약품안전처",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "other"
+    ],
+    "primary_topic": "other",
+    "newsId": "156793507"
+  },
+  {
     "id": "aa8d5bbb259f1b6f",
     "agency_id": "moe",
     "title": "데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가?",
@@ -24,6 +554,30 @@
     ],
     "primary_topic": "talent",
     "newsId": "156793469"
+  },
+  {
+    "id": "c99d6db30157a287",
+    "agency_id": "kasa",
+    "title": "우주항공청·사천시·KAI, '사랑의 김장 나눔'으로 지역사회에 온기 전해",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793601",
+    "published": "2026-12-12",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "우주항공청(청장 오태석)은 12월 12일(토) 사천시, 한국항공우주산업㈜(이하 'KAI')과 함께 사천 KAI 본사 식당에서 '사랑의 김장 나눔 행사'를 개최하고, 직접 담근 김장김치를 지역 내 취약계층과 사회복지시설에 전달했다.  이번 사랑의 김장 나눔 행사에는 우주항공청 권현준 차장, 사천시장, KA... 2026-12-12 우주항공청",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-14T19:08:09+09:00",
+    "topics": [
+      "public"
+    ],
+    "primary_topic": "public",
+    "newsId": "156793601"
   },
   {
     "id": "49eaacbb06409e1d",
