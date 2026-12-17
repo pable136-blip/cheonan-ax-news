@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:46:49+00:00",
+  "updated": "2026-12-17T11:08:36+00:00",
   "topics": [
     {
       "id": "genai",
@@ -148,7 +148,7 @@
     },
     "moip": {
       "genai": 2,
-      "agent": 4,
+      "agent": 5,
       "physical": 4,
       "industry": 7,
       "data": 10,
@@ -325,7 +325,7 @@
     "molit": {
       "genai": 0,
       "agent": 0,
-      "physical": 16,
+      "physical": 17,
       "industry": 9,
       "data": 5,
       "infra": 3,
@@ -904,7 +904,7 @@
       "physical": 1,
       "industry": 0,
       "data": 8,
-      "infra": 1,
+      "infra": 2,
       "smartcity": 0,
       "startup": 1,
       "talent": 3,
@@ -1013,11 +1013,11 @@
   },
   "totals": {
     "genai": 75,
-    "agent": 49,
-    "physical": 179,
+    "agent": 50,
+    "physical": 180,
     "industry": 257,
     "data": 257,
-    "infra": 151,
+    "infra": 152,
     "smartcity": 20,
     "startup": 207,
     "talent": 476,
@@ -1110,7 +1110,7 @@
     },
     "2026-Q4": {
       "diplomacy": 19,
-      "physical": 52,
+      "physical": 53,
       "smartcity": 4,
       "talent": 99,
       "data": 61,
@@ -1118,14 +1118,14 @@
       "security": 50,
       "industry": 67,
       "public": 56,
-      "agent": 12,
+      "agent": 13,
       "genai": 21,
       "law": 15,
-      "infra": 14,
+      "infra": 15,
       "startup": 8
     }
   },
-  "newsTotal": 2775,
+  "newsTotal": 2778,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",

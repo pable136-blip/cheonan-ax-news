@@ -1,5 +1,54 @@
 [
   {
+    "id": "e76a74c59ddf9867",
+    "agency_id": "molit",
+    "title": "택시 노사와 상생협약 맺고 자율주행차 3천대 달린다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794306",
+    "published": "2026-12-17",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "택시 노사와 상생협약 맺고 자율주행차 3천대 달린다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. 2026-12-17 국토교통부",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "자율주행"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-17T20:04:42+09:00",
+    "topics": [
+      "physical",
+      "diplomacy"
+    ],
+    "primary_topic": "physical",
+    "newsId": "156794306"
+  },
+  {
+    "id": "e0243fe2c3817162",
+    "agency_id": "pipc",
+    "title": "인공지능·양자컴퓨팅 시대, 개인정보 현안을 기술 전문가들과 함께 풀어간다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794265",
+    "published": "2026-12-17",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "인공지능·양자컴퓨팅 시대, 개인정보 현안을 기술 전문가들과 함께 풀어간다  - '26년 주요 활동 및 분과별(3개) 성과공유 등을 위한 제4기 「개인정보 기술포럼」 총회·성과보고회 개최  - 인공지능을 활용한 개인정보 유출 위협 동향, 양자내성암호 등 신기술 도입 필요성 등에 대... 2026-12-17 개인정보보호위원회",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-17T20:04:42+09:00",
+    "topics": [
+      "infra"
+    ],
+    "primary_topic": "infra",
+    "newsId": "156794265"
+  },
+  {
     "id": "b9562bf78635d84a",
     "agency_id": "nfa",
     "title": "소방청, 2030년까지 '소방 인공지능(AI) 대전환' 추진… 현장은 더 안전하게, 행정은 더 효율적으로",
@@ -24,6 +73,31 @@
     ],
     "primary_topic": "security",
     "newsId": "156794158"
+  },
+  {
+    "id": "60352106a4d0a099",
+    "agency_id": "moip",
+    "title": "'직원이 만든 인공지능(AI) 앱, 정식 업무시스템으로' 지식재산처, '올해의 인공지능(AI)-지식재산(IP) 앱' 선정·시상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794277",
+    "published": "2026-12-17",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "'직원이 만든 인공지능(AI) 앱, 정식 업무시스템으로'  지식재산처, '올해의 인공지능(AI)-지식재산(IP) 앱' 선정·시상  - '직원 주도 인공지능 업무혁신'... 앱·프롬프트 47개 등록 -  - 심사기준 챗봇 · 특허심사도우미 등 우수 앱 발굴 -  - 2... 2026-12-17 지식재산처",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능",
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-17T20:04:42+09:00",
+    "topics": [
+      "agent"
+    ],
+    "primary_topic": "agent",
+    "newsId": "156794277"
   },
   {
     "id": "4da50a05e8216bee",
