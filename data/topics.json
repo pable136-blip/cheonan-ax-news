@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:08:36+00:00",
+  "updated": "2026-12-18T01:44:45+00:00",
   "topics": [
     {
       "id": "genai",
@@ -173,8 +173,8 @@
       "startup": 67,
       "talent": 90,
       "law": 49,
-      "security": 33,
-      "public": 47,
+      "security": 34,
+      "public": 48,
       "diplomacy": 46,
       "other": 32
     },
@@ -230,7 +230,7 @@
       "genai": 1,
       "agent": 1,
       "physical": 32,
-      "industry": 66,
+      "industry": 67,
       "data": 5,
       "infra": 12,
       "smartcity": 0,
@@ -246,7 +246,7 @@
       "genai": 0,
       "agent": 0,
       "physical": 0,
-      "industry": 39,
+      "industry": 40,
       "data": 1,
       "infra": 1,
       "smartcity": 0,
@@ -707,7 +707,7 @@
       "other": 2
     },
     "pps": {
-      "genai": 1,
+      "genai": 2,
       "agent": 2,
       "physical": 3,
       "industry": 6,
@@ -891,7 +891,7 @@
       "infra": 0,
       "smartcity": 0,
       "startup": 1,
-      "talent": 7,
+      "talent": 8,
       "law": 10,
       "security": 4,
       "public": 5,
@@ -909,7 +909,7 @@
       "startup": 1,
       "talent": 3,
       "law": 3,
-      "security": 38,
+      "security": 39,
       "public": 1,
       "diplomacy": 1,
       "other": 1
@@ -1012,18 +1012,18 @@
     }
   },
   "totals": {
-    "genai": 75,
+    "genai": 76,
     "agent": 50,
     "physical": 180,
-    "industry": 257,
+    "industry": 259,
     "data": 257,
     "infra": 152,
     "smartcity": 20,
     "startup": 207,
-    "talent": 476,
+    "talent": 477,
     "law": 217,
-    "security": 178,
-    "public": 322,
+    "security": 180,
+    "public": 323,
     "diplomacy": 225,
     "other": 162
   },
@@ -1112,23 +1112,23 @@
       "diplomacy": 19,
       "physical": 53,
       "smartcity": 4,
-      "talent": 99,
+      "talent": 100,
       "data": 61,
       "other": 83,
-      "security": 50,
-      "industry": 67,
-      "public": 56,
+      "security": 52,
+      "industry": 69,
+      "public": 57,
       "agent": 13,
-      "genai": 21,
+      "genai": 22,
       "law": 15,
       "infra": 15,
       "startup": 8
     }
   },
-  "newsTotal": 2778,
+  "newsTotal": 2785,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
-    "count": 476
+    "count": 477
   }
 }
