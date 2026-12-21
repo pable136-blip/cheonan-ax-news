@@ -1,5 +1,81 @@
 [
   {
+    "id": "78d4a1249755a16b",
+    "agency_id": "msit",
+    "title": "피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794655",
+    "published": "2026-12-21",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "-  출범 초기  120  여 개에서  490  개 기업  ·  기관으로 민관 협력 생태계 확대  -  -  데이터 가이드라인 초안 공개  ,  모두의  AI  공장장 보급  ·  확산  ,  국민성장펀드 지원대상 발굴  -  -  2027  년 지역  ·  산업계 ... 2026-12-21 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-21T10:29:32+09:00",
+    "topics": [
+      "industry",
+      "data"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156794655"
+  },
+  {
+    "id": "532bddac330b9dc8",
+    "agency_id": "molit",
+    "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794616",
+    "published": "2026-12-21",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "공간정보산업, 데이터·SW 날개 달고 '내실 성장' 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. 2026-12-21 국토교통부",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "데이터"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-21T10:29:32+09:00",
+    "topics": [
+      "data"
+    ],
+    "primary_topic": "data",
+    "newsId": "156794616"
+  },
+  {
+    "id": "3f2a0b91c126460c",
+    "agency_id": "mss",
+    "title": "중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794618",
+    "published": "2026-12-21",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "중소벤처기업부(장관 이소영, 이하 중기부)는 지난 11월 자율주행자동차 (FSD)체험에 이어 12월에는 인공지능(이하 AI) 안경을 두 번째 혁신기술 체험 주제로 선정하고, 직원들이 직접 착용해 보는 프로그램을 운영한다고 밝혔다.  이번 체험은 벤처·스타트업 육성 정책을 담당하는 직원들이 빠... 2026-12-21 중소벤처기업부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "자율주행"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-21T10:29:32+09:00",
+    "topics": [
+      "physical",
+      "industry",
+      "startup"
+    ],
+    "primary_topic": "physical",
+    "newsId": "156794618"
+  },
+  {
     "id": "fa39654526ed8eb7",
     "agency_id": "rda",
     "title": "로봇 스스로 이동하며 촬영 '토마토' 수확과 출하 의사결정 돕는다",
