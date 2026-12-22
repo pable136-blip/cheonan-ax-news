@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:53:42+00:00",
+  "updated": "2026-12-22T03:33:43+00:00",
   "topics": [
     {
       "id": "genai",
@@ -133,7 +133,7 @@
     "cheonan": {
       "genai": 18,
       "agent": 3,
-      "physical": 15,
+      "physical": 16,
       "industry": 7,
       "data": 2,
       "infra": 2,
@@ -165,13 +165,13 @@
     "msit": {
       "genai": 16,
       "agent": 14,
-      "physical": 30,
+      "physical": 31,
       "industry": 50,
       "data": 33,
       "infra": 71,
       "smartcity": 0,
       "startup": 67,
-      "talent": 90,
+      "talent": 91,
       "law": 49,
       "security": 35,
       "public": 49,
@@ -184,12 +184,12 @@
       "physical": 2,
       "industry": 2,
       "data": 11,
-      "infra": 4,
+      "infra": 5,
       "smartcity": 0,
       "startup": 11,
       "talent": 18,
       "law": 5,
-      "security": 29,
+      "security": 30,
       "public": 50,
       "diplomacy": 15,
       "other": 2
@@ -262,7 +262,7 @@
       "genai": 2,
       "agent": 2,
       "physical": 8,
-      "industry": 4,
+      "industry": 5,
       "data": 9,
       "infra": 1,
       "smartcity": 0,
@@ -283,7 +283,7 @@
       "infra": 0,
       "smartcity": 0,
       "startup": 1,
-      "talent": 73,
+      "talent": 74,
       "law": 3,
       "security": 1,
       "public": 1,
@@ -339,7 +339,7 @@
       "other": 7
     },
     "mafra": {
-      "genai": 1,
+      "genai": 2,
       "agent": 0,
       "physical": 11,
       "industry": 11,
@@ -446,7 +446,7 @@
       "talent": 2,
       "law": 1,
       "security": 0,
-      "public": 0,
+      "public": 1,
       "diplomacy": 32,
       "other": 3
     },
@@ -523,7 +523,7 @@
       "infra": 0,
       "smartcity": 0,
       "startup": 0,
-      "talent": 9,
+      "talent": 10,
       "law": 0,
       "security": 2,
       "public": 1,
@@ -576,7 +576,7 @@
       "security": 0,
       "public": 14,
       "diplomacy": 10,
-      "other": 1
+      "other": 2
     },
     "npa": {
       "genai": 0,
@@ -647,7 +647,7 @@
       "agent": 1,
       "physical": 10,
       "industry": 8,
-      "data": 18,
+      "data": 20,
       "infra": 2,
       "smartcity": 0,
       "startup": 5,
@@ -768,7 +768,7 @@
       "security": 0,
       "public": 4,
       "diplomacy": 0,
-      "other": 1
+      "other": 2
     },
     "nfa": {
       "genai": 0,
@@ -1012,20 +1012,20 @@
     }
   },
   "totals": {
-    "genai": 76,
+    "genai": 77,
     "agent": 51,
-    "physical": 184,
-    "industry": 262,
-    "data": 258,
-    "infra": 153,
+    "physical": 186,
+    "industry": 263,
+    "data": 260,
+    "infra": 154,
     "smartcity": 20,
     "startup": 207,
-    "talent": 477,
+    "talent": 480,
     "law": 217,
-    "security": 183,
-    "public": 326,
+    "security": 184,
+    "public": 327,
     "diplomacy": 225,
-    "other": 164
+    "other": 166
   },
   "quarters": {
     "2025-Q3": {
@@ -1110,25 +1110,25 @@
     },
     "2026-Q4": {
       "diplomacy": 19,
-      "physical": 57,
+      "physical": 59,
       "smartcity": 4,
-      "talent": 100,
-      "data": 62,
-      "other": 85,
-      "security": 55,
-      "industry": 72,
-      "public": 60,
+      "talent": 103,
+      "data": 64,
+      "other": 87,
+      "security": 56,
+      "industry": 73,
+      "public": 61,
       "agent": 14,
-      "genai": 22,
+      "genai": 23,
       "law": 15,
-      "infra": 16,
+      "infra": 17,
       "startup": 8
     }
   },
-  "newsTotal": 2803,
+  "newsTotal": 2817,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
-    "count": 477
+    "count": 480
   }
 }
