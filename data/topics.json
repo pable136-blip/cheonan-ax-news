@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:41:38+00:00",
+  "updated": "2026-12-24T02:57:41+00:00",
   "topics": [
     {
       "id": "genai",
@@ -267,7 +267,7 @@
       "infra": 1,
       "smartcity": 0,
       "startup": 4,
-      "talent": 82,
+      "talent": 83,
       "law": 7,
       "security": 0,
       "public": 16,
@@ -1020,7 +1020,7 @@
     "infra": 155,
     "smartcity": 20,
     "startup": 208,
-    "talent": 481,
+    "talent": 482,
     "law": 218,
     "security": 186,
     "public": 330,
@@ -1112,7 +1112,7 @@
       "diplomacy": 19,
       "physical": 62,
       "smartcity": 4,
-      "talent": 104,
+      "talent": 105,
       "data": 69,
       "other": 90,
       "security": 58,
@@ -1125,10 +1125,10 @@
       "startup": 9
     }
   },
-  "newsTotal": 2842,
+  "newsTotal": 2843,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
-    "count": 481
+    "count": 482
   }
 }
