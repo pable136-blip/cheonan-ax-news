@@ -1,191 +1,852 @@
 {
-  "updated": "2026-12-24T10:29:30.896363+09:00",
-  "lastSuccess": "2026-12-24T10:29:30.896363+09:00",
+  "updated": "2026-12-25T10:20:55.051335+09:00",
+  "lastSuccess": "2026-12-25T10:20:55.051335+09:00",
   "method": "Google 뉴스 검색 RSS · 제목에 천안 포함 · 최근 7일 검색 / 30일 보관",
   "sources": [
     {
       "name": "전체 매체 검색",
       "status": "ok",
-      "count": 98,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 97,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "대전일보",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "충청투데이",
       "status": "ok",
-      "count": 2,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 4,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "중도일보",
       "status": "ok",
-      "count": 44,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 47,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "충청일보",
       "status": "ok",
-      "count": 28,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 25,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "충청신문",
       "status": "ok",
-      "count": 6,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 7,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "충남일보",
       "status": "ok",
-      "count": 41,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 50,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "금강일보",
-      "status": "ok",
-      "count": 32,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00",
+      "error": "HTTPError"
     },
     {
       "name": "굿모닝충청",
-      "status": "ok",
-      "count": 5,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00",
+      "error": "HTTPError"
     },
     {
       "name": "시사뉴스24",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "뉴스파고",
       "status": "ok",
-      "count": 15,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 16,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "천안신문",
       "status": "ok",
-      "count": 63,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 71,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "천안아산신문",
       "status": "ok",
-      "count": 9,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 6,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "C뉴스041",
       "status": "ok",
-      "count": 2,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 1,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "연합뉴스",
       "status": "ok",
-      "count": 11,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 12,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "뉴시스",
       "status": "ok",
       "count": 31,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "뉴스1",
-      "status": "ok",
-      "count": 10,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00",
+      "error": "HTTPError"
     },
     {
       "name": "조선일보",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 0,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "중앙일보",
       "status": "ok",
-      "count": 2,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 1,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "동아일보",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 0,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "한겨레",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "경향신문",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "한국일보",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "서울신문",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00",
+      "error": "HTTPError"
     },
     {
       "name": "국민일보",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "세계일보",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "문화일보",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "매일경제",
       "status": "ok",
-      "count": 3,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "count": 4,
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     },
     {
       "name": "한국경제",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-24T10:29:30.896363+09:00"
+      "checkedAt": "2026-12-25T10:20:55.051335+09:00"
     }
   ],
   "articles": [
     {
+      "id": "af1b9afa3db78e342a79",
+      "title": "천안세계크리스마스축제 오늘 폐막…이우빈·박지헌 특별공연 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9lOC0yMjBmNHNRTW5tRU9lN0MwQzNtV3J3a01oR2JRcElvWXVUZW94RXhsbHpPSHJBOWFZa0l2bGhlSlU?oc=5",
+      "published": "2026-12-25T10:03:58+09:00",
+      "topic": "문화·생활",
+      "group": "충청·지역"
+    },
+    {
+      "id": "6f1a24306b798cc88bf7",
+      "title": "천안 청수도서관, 겨울방학 원어민 영어작문 프로그램 운영",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uZUYxUFVHeXRIZ0xoeE92VjdWZmdSdmxRSGE4bndFSDE5RWJSM045NHltMVVOYlUtMEpQUS1yUmVsak42RWJJWU9Zbm56R2Y5cGl6YThRd3BBVkNsSGJLVVZaVjBFNjJhOExSTQ?oc=5",
+      "published": "2026-12-25T10:00:59+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "a049a1d6b697118264a5",
+      "title": "천안시 원성1동 주민자치회, 이웃돕기 성금 기탁",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZUxRNTdKSFB2TkVwd2R2dnlndzM5TVR4Y0ZPZWVJU1FRd044X3p4bFFUdmx6alhET2Npb0VpUHd6SkpHOUpBSk9pNEZMYVVDcUJkNGRNS1hnbFZlaGgyYVd6UlNzOU92WDM0UQ?oc=5",
+      "published": "2026-12-25T10:00:42+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "d5748a5caf2a82586e16",
+      "title": "에스피네이처 천안슬래그공장, 천안사랑장학재단에 장학기금 500만원 전달",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GZ2hRVUtKMURTU1dtQUJNclNaVk1yOVpRSTJJLURIRWdxMW5NdE0xUWhSb2lkX0x4OUdQLUM1eGZZQ19GSVI2SXRpZFJxQkF4WnQ2ZWpVZXF1TExtV18wTEtVeUgtem5pY0RSTQ?oc=5",
+      "published": "2026-12-25T10:00:40+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "1ec17e5f95ea94dd742a",
+      "title": "태양오토바이, 천안시건강가정지원센터에 따뜻한 나눔 지역사회 취약·위기가족에 후원금 전달",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dFkxQ2otVlZPR0VnTEh1cmtBSXdPYlhTcTZzTzRLd3JhM21Malk2ZUc4QmVjeEpPM0p2ZlQxMEdJQ25GSlNFVXlCNGczSHdaT2JoZmk5U2pDNHR2SmthaG1fZGdHT21tQTEwMg?oc=5",
+      "published": "2026-12-25T10:00:22+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "8e41e560562a78708406",
+      "title": "천안문화재단, 천안예술의전당 전시실·한뼘갤러리 참여자 모집",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5keUR6LTZ6RUpTbmhGYnF4WjZUM1RXRkZqLUZfcXE4c2ZNYlM2dDlDQ1ZSdjkwTExJWEV2MEJheU5CTlpuVnFkbTVnWXpYRWY1OVpYakI2T29kRjdPajlybmRGcndKUXNLRXVMWg?oc=5",
+      "published": "2026-12-25T10:00:12+09:00",
+      "topic": "문화·생활",
+      "group": "충청·지역"
+    },
+    {
+      "id": "c32a39401cac9a436170",
+      "title": "[현장영상] 50km 걸어 천안 도착한 장동혁…“법치·민주주의 지킬 것” > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9BSWxteEhRZW5qRmNvNG9oUUdZX1RWV0ZHX2QyOXllNmJLdWFNaW5fRkdDSVkzdDFrT3hCNjJNbFVHVWs?oc=5",
+      "published": "2026-12-25T09:15:03+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "308cdcf50160a61d48aa",
+      "title": "[아침 뉴스픽] 천안시 731명 정기인사…기준인건비 225억원 증액 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9XaV95Z0VqS29qZXkzWHMzOUVfamZuZUs4NklUYzgtR3NURWlFY2VTVTJ3X3p5WEFQd3gzMlRMU1daUG8?oc=5",
+      "published": "2026-12-25T08:31:01+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "8bcf315ba986a7df53ef",
+      "title": "국민의힘, 성탄절에도 “탄핵 규탄”…장동혁, 천안서 평택까지 도보 행진",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdmNRZTZDdG45SjlvckVyTDhJVHN1R0E5Qm8tMkgxcmpCc3BkLWNiZHFncmFNdklLNzFHTDFGOGVaTWpmMFpGRmVqVTJyLXEtMVZVOTRJNC1mMms?oc=5",
+      "published": "2026-12-25T01:08:00+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "001d07fa52e04a5669d0",
+      "title": "[현장] 장동혁, 50㎞ 걸어 천안 도착…“법치·민주주의 지킬 것” > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9JUGpZZ3MzNkdGaENGWHBlMHVReEVtWXVfSGZ1SDBUU1Z3ZEtLVlFnRzBhY0tycEQ4YlRCV3NVbGhUbTg?oc=5",
+      "published": "2026-12-24T22:51:21+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "724901414df9dc5913e5",
+      "title": "[투데이슈] 천안시 출연기관장 인사청문 마무리 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5HTTc2MFFpX1dxS0hkcUR3UDE3STFMNjU0eEY0cmtzdnhzaHBrY3lJbHJzX2xGYjliN3lER01KSnRrODQ?oc=5",
+      "published": "2026-12-24T17:33:03+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "fc3cf7b6ead61e37c79f",
+      "title": "천안시, 캄보디아와 계절근로자 도입 협약…농촌 인력 수급 다변화 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE51REUwaHZhSWRhakJzLVdOcjkwYkZNenMxdUdtTk43Mm9MaWRCUmJ6dkZ6Q2o1aVhaRkU2a2N5N1NvUGM?oc=5",
+      "published": "2026-12-24T17:10:18+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "bf872745a962afc44bb7",
+      "title": "천안문인협회, 제5회 천안문학상 수상자 발표",
+      "source": "엠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43Vjl3Wm5ZczNaV1hiZ1BFeW1jV1ItYnR5eHdCNGJ6RGFHVzdpbEVDYUZoaWVFQlRzc3kxaWMyb20yb2lkazI5VUdVYUN0NDdmRF9PQUZSRDRHblhzbjQ1LXBsT1cwY0E?oc=5",
+      "published": "2026-12-24T17:10:17+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "d3d2cffb24d235d1e460",
+      "title": "천안지역 어린이집 3곳, 천안시종합사회복지관에 연말맞이 따뜻한 후원",
+      "source": "로컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04NGxIZzhuQ1JGa0VQZUdSWVFQajUwQXBGcGdpVFBma2VUOW1TenJ2VEJyRUUzMDZveFpMRVpWa3VjS3JsYUtzbFlIbVN2cGNWbE1mYm1fcDFfeUJibGVOcVdLUXdTM1ZneFRRZXdYalQ?oc=5",
+      "published": "2026-12-24T17:08:15+09:00",
+      "topic": "교육·복지",
+      "group": "기타 매체"
+    },
+    {
+      "id": "15a3709dc733bf3d7edf",
+      "title": "천안의료원, 대한행정사회 천안시지회와 상호 업무협약 체결",
+      "source": "로컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PSWlZRXlpeUYxSlZQYUhTX2VDaEoyWXVPc0F4R3NmYVY2bmo3dUVvX3o2cm1hR1FoQWtka1ZMRG05MC02U1VnQWpGUkVFNEFIWUpLOWZRZmQtLWpHSE5USHAzWkdTb1BYWGRJel9iT0U?oc=5",
+      "published": "2026-12-24T17:01:22+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "edd5c3c313ee4c937c28",
+      "title": "천안 곳곳에 성탄절 온정…기업·시민·아이들이 이웃에 선물",
+      "source": "천안아산신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IZjBlSFFWRnpJVEVfRFJMNDlfSFVRc1NVc2JuREtfeWcxM2pJdlppUjJ3Ny1TYkFGcUtONjNFTWJfWVhTVEZySnpKWmFWaS0xR1ZUUUtRYW5MMzFreFJRR3B2RXdCdw?oc=5",
+      "published": "2026-12-24T17:00:11+09:00",
+      "topic": "경제·개발",
+      "group": "충청·지역"
+    },
+    {
+      "id": "db352343468ed3402033",
+      "title": "[투데이슈] ‘117표 대 112표’…한남교 천안시체육회장 3선 성공 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9kT3k1elJRVy16dVVaeUY4UlRGclF3blF1TUZBNUdaTmFFQjRLb1NHdl81NFVxT3ctdXdfdXNnNWJTbEE?oc=5",
+      "published": "2026-12-24T16:58:33+09:00",
+      "topic": "문화·생활",
+      "group": "충청·지역"
+    },
+    {
+      "id": "0624733c40e2fd6d6a85",
+      "title": "천안흥타령춤축제, 충남도 ‘1시군 1품 축제’ 3년 연속 종합 1위",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RbGZwVFJ4aEVaYTVINm1PMkUxNzZjQzJoN0tlNnJqaGFXNzd0ajRwQ2lpZ29QcjR2ODFfWGlBSy1KbGdhcXdqWldyemY3U3pMcjFqRnp4SDlBQU9ZQnBsYmNHWXk?oc=5",
+      "published": "2026-12-24T16:56:41+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "b34c2f17617ee5afa0f7",
+      "title": "순천향대천안병원, 제6기 상급종합병원 지정으로 충남북부권 재진입",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxcnhVX0xGcUZTNTY1VS1OU2RjRDFmcWFLcUdCdm9ONVFNQy10TW9zZjFTRXNBdkhrYmtuaUJGNmQ5c0Y1QTdEWVgwd0ZaR0lwTlNtNnFGOFhtQ0ZEWDRxRG1tSXU?oc=5",
+      "published": "2026-12-24T16:54:52+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "05b70e92e659b4847fbe",
+      "title": "천안 삼룡천 정비 공정률 39.3%…계획보다 19.87%p 뒤처져 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBoUXYzMXRpLVBqdjgyUm05NkpuMDVYOTFoYzhIWWVKYTlucjd1Rzk2QzRzQ3Q3bTFPWThPSkhmSGlSN1k?oc=5",
+      "published": "2026-12-24T16:43:25+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "e344ab2985d9ccc5368a",
+      "title": "천안, 내년 아침돌봄 5곳…자립준비청년 정착금 2000만원",
+      "source": "천안아산신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZcW9DREZlS1ZlMkxYVExlMTB2WFF0bkJwVkxvMGRWR1RpVkMtSTZwakc1dEUwZ21CZ19mV1JRWkxhdmZrUGsyTWtlcFVBTEZHNGZUcEoybktiWEp5dWRZTXpaN0Q?oc=5",
+      "published": "2026-12-24T16:27:07+09:00",
+      "topic": "교육·복지",
+      "group": "충청·지역"
+    },
+    {
+      "id": "3c26832266a315d59b71",
+      "title": "충남도, 천안부시장에 조일교…4급 이상 78명 인사",
+      "source": "충청뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aUxMdGd0dklsTTg2Sk4xcHg2eEpfaFVvREF1d2xhcHlITlppS1p2aWhIUzJKdmcyRW4tNGRWUFlETUVFM3hPeXN1ZmF0MmhGYW1RVzBTaDNibWFwMVNicmFBUndFVkFMVGpVVQ?oc=5",
+      "published": "2026-12-24T16:27:00+09:00",
+      "topic": "행정·정치",
+      "group": "기타 매체"
+    },
+    {
+      "id": "597de212ff7f56cfe790",
+      "title": "충남도, 2027년 상반기 4급 이상 78명 인사…천안부시장에 조일교 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB1UVRnQTBrQjY0VGVOWEQ4VlVkMlVWajBWTk1jRFhfVGpfX3FtaVprYnpvRlBDT0pmSVc2N2E4WWF0aGM?oc=5",
+      "published": "2026-12-24T16:19:46+09:00",
+      "topic": "행정·정치",
+      "group": "충청·지역"
+    },
+    {
+      "id": "0d0622701d17102fa460",
+      "title": "천안부시장에 조일교…충남도, 4급 이상 78명 인사",
+      "source": "굿모닝충청",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wMGl2MzE0dTAxWWtQeUdrUFVmLXpsTk5LTXRKQXg1clNhODlIVi1EdWVxdHd2LW5DbktOVk5aOEMyY2lTZ2xWNHI0OWtVUUFBRUdqci1aR3FueTZTNVFvMkl5dGR0bVF6R29Oby1NMHdGdw?oc=5",
+      "published": "2026-12-24T16:00:01+09:00",
+      "topic": "행정·정치",
+      "group": "충청·지역"
+    },
+    {
+      "id": "cabd57e4608d52d8eb84",
+      "title": "충청권 상급종합병원 5곳으로…순천향대 천안병원 재진입",
+      "source": "충청투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iYm96R2k3dUVvWjF2RXRSdGdLbEdUSXpHX0VhMlh3OXFpV1dMQnpiNFRzbHpfMGhVMjg4MWtNWjVvdlppV1BBNnIxcnZGcGxGV0JBWDZub0tJSVZZdUp1MTE1RjEyMExha0hFcVdn?oc=5",
+      "published": "2026-12-24T15:54:55+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "2ef8083da1ed9926c4b1",
+      "title": "천안시 부시장에 조일교 충남도 경제통상국장",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OMEtMd05uMDU0WXdoQ0FpOVd6dVdmTFJobElwUDJVV2ZsLWtkZUk1SGU5Vm5UVWNqX3VmTEl6SHY1MmxJRk95bjZUQnhpQzB4UlZYN2s0QVRSc01aYTVNd9IBeEFVX3lxTE1FTDFLTFBVTXdsSmo1RTFpcGxkSFQ3WkFDM3FNbHhpN0d4Y01TaHM2a1Y3MVFEU2VlOWwwc0llWGRpdDBReF83YXNvQi1JdmFOQTVKVWEyWUlpamJ1c0Y2RWdVOUhoT3NqbjQ0bEI2bzZRNXhIQjdpMQ?oc=5",
+      "published": "2026-12-24T15:53:20+09:00",
+      "topic": "행정·정치",
+      "group": "중앙·통신"
+    },
+    {
+      "id": "a7cc87e1705a8f7ad57d",
+      "title": "세종~천안 BRT 2단계 정부 계획 반영…아산·천안 광역교통망 확충",
+      "source": "천안아산신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pakUwZFpKbmo4Z29zcUJaR2szeUtxeWF4akhRNGhPUHFqazRPb002WGhOWXEwNmJ2YlU0VnhsVk1jMldBWnJWd04xajdUMV9ObV84bkJsQ3VMXzFnZ3lMa01vWUg?oc=5",
+      "published": "2026-12-24T15:48:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "8076cf4d80c73211aab9",
+      "title": "천안·아산서 노인일자리 소득 안정 토론…월 40만원대 중간형 제안",
+      "source": "천안아산신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tZnkxeGIxZi11dHhGak5YYTh4U3h3VVM5LVBCMWdFMW5qbXgxY3MxREdEenhMZmJNQ1NkT092aElhMWdIZDJqdnliaHNpUTFoeVVqUFdLOHNiVGpvWXV5R2JSTVU?oc=5",
+      "published": "2026-12-24T15:44:44+09:00",
+      "topic": "경제·개발",
+      "group": "충청·지역"
+    },
+    {
+      "id": "02ee9610d5d1cdd94eeb",
+      "title": "충남 상급종합병원 2곳 모두 천안…서남부권은?",
+      "source": "굿모닝충청",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lUGdrX3NZcTNKWGg3cnctVzYzbEVVUkJVb2tCVnExNG9mWXhVcW5WbFVJUS01M0JkcUluUHdoTkZ3TnQyWHdYNnhMNGNRMTBmcnhJdURlZ3o4RGtTNDZ0blNKNjJLaFBNTk1RQmsyb3pOUQ?oc=5",
+      "published": "2026-12-24T15:42:05+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "e436a26607cce11b2f63",
+      "title": "순천향대천안병원, 상급종합병원 재진입…충남 2곳으로 늘어(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6dGRRd1pqQm0wa0dZR3gwT1E3X0NGYTA0Q2FYQlA1bDdnaFB6cTc0c1ZZS2lnUm1aUWUzejhrQUJyQWtwYWp3R3UyUXB5UXlxbXZpRUFVM3RuQ1nSAWBBVV95cUxOTGMyNFE4cHZ5TWMwc1kzdTFrTS1vQUExRUhtdVhmLVgxVDItSmU4NE82eGVXR3djeVJJeEYyTGVFRjJsWkw0clduVktISExjRU4yR0FkalFZUC03cmo2UkM?oc=5",
+      "published": "2026-12-24T15:16:33+09:00",
+      "topic": "기타",
+      "group": "중앙·통신"
+    },
+    {
+      "id": "839dc4fd67dc5f15afe1",
+      "title": "천안시, 캄보디아와 계절근로자 MOU…충남 시군 동참",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mLWhNRzdFNmp2a1ZVUjgwa0tQVDRsdHpJR0VRem9IazZkeUFRaF9TUzN0NkQya1BiNFI2OENMbFd4Y1BsVDQ5a1VyUHdOMHVCeUxiWGxaVFZDQkhwZGRHWtIBeEFVX3lxTFBBeXhtQzRnYTlHYm8xc3ZiaDlUSTlhNFJLNkt2Tzd0VnFjOXlNcGJsbXptNGNYcHFTZWg3OC0zZGxVbENCU1RKSEZvOFRXTHMwaUphNHg2NThWLWRCV0tFM3ZhLVUwaFY5djRmUzV2OUM5YXQwbjM2Wg?oc=5",
+      "published": "2026-12-24T15:16:23+09:00",
+      "topic": "기타",
+      "group": "중앙·통신"
+    },
+    {
+      "id": "6d97d7e4314a807c9192",
+      "title": "충남 상급종합병원 3년 만에 2곳으로… 순천향대 천안병원 재지정",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Sc0VZSHlDWW4ydW1pUXRlcUVxQUlaTUU4NnZ0ZkIzR1FtMGZrZG5WRTdKeDN1TUhJZTNESHhJWmxNUTJYZzl0c1Z1LUozc3F1bGx5eQ?oc=5",
+      "published": "2026-12-24T15:13:52+09:00",
+      "topic": "기타",
+      "group": "중앙·통신"
+    },
+    {
+      "id": "20ca4b90f3efcdebb662",
+      "title": "단국대병원·순천향대 천안병원 ’상급병원’ 지정…“도민건강권 강화“",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xekVuY2c3T1F2QnJ0X1JyUE1wNzZWeVpGeU5UTFM2alNiUy1TV2dLdUIyS19mNlA5UUtNUWtSWHlPQjhYUlFXUzEwdkVTc3ZfU0xULUljWkVzS0JNU05FYmlpTUt2NGs?oc=5",
+      "published": "2026-12-24T14:52:00+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "6800904b68fa3c542634",
+      "title": "팍코리아, 천안 병천면에 이웃돕기 성금 100만원 기탁 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBpTWw4RkVLTi1ZNnJLanZ0NkN4YVFzOE5GaE5lSHJCN3FNTnRvcUlSZWpqQlA5cTM3bzJpaW1tUEoxMHc?oc=5",
+      "published": "2026-12-24T14:43:01+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "bce64252f0a4b2923f81",
+      "title": "KTX천안아산역 앞 유턴구간 없애…\"불법유턴 조장 우려\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pYm5MUlkzZGtyVjVsam5QRTRZelBvdGxOYS1INFQwckFxYjI2ZWwxWXd5SWFTV2lTOU1UREgyU3VoMEFzUk9lMjJxa1VPNU9PbXJHdFN2TGllYnhYaVdSZ9IBeEFVX3lxTE1yajdpZERsc1JUNC05S0pGeFg2LXQ3NC1WYTZjYzA2c0ZnSHFVa3dNaDQ5MFM4M1drYmhrbmpCdWk1eHlDVWNsS1R6dkd3eHgxdjdXRWt5TTA4bTN0N29aOU5RX1NvY2RycDdHSGNYY0JManIzQmhfUA?oc=5",
+      "published": "2026-12-24T14:34:48+09:00",
+      "topic": "기타",
+      "group": "중앙·통신"
+    },
+    {
+      "id": "c16a04b0d14614e19262",
+      "title": "천안시, 2026년도 연말 시정평가 성적 빛나",
+      "source": "충청뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DUTRxSmM1THh6VzZnUmVoT3pMdVFqUW8tclpzY3BmaFZiQnk5M21UTjVSQk9tSmRVVWtKcWREajh0QlhlR05GY2g1MWhSTnE1eGpsYW0xNE03VVRmVkQzaE96b0p1aG10bUR0Ng?oc=5",
+      "published": "2026-12-24T13:54:42+09:00",
+      "topic": "행정·정치",
+      "group": "기타 매체"
+    },
+    {
+      "id": "c9b4a51d7d5740f69fbe",
+      "title": "[인사] 충남 천안시",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1veWszc05pVEFIdFR2SWZWa0lXZnd5RklCdVRPSGExNU1zU3I2cXByZXlWbEZlWEF2NF95R1RwS2dWNV95T1dSLS1IeWFldUZtendVZjhjNWotTmPSAWBBVV95cUxObGMtM2otMFRpbU9pUFNSRmFnVWFYSllnR3N0a05uU3laOGNpV0t1MjEyTWtUcmR0elZNOEhESmFaZUtvdE9rckliMkVSQXJOWFdqS09OTVFQby1hazRpcFY?oc=5",
+      "published": "2026-12-24T13:46:17+09:00",
+      "topic": "기타",
+      "group": "중앙·통신"
+    },
+    {
+      "id": "b487fc196a696d103100",
+      "title": "“아파트는 들어서는데 역은 언제”…천안 부성지구 교통 대란 우려에 의회·주민 ‘맞손’",
+      "source": "중부매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmMUhpV2tQcDg3WERSRUNjX2wxc3lFM01iLWJzSVJhTTNrR2xndkVqVHNHakx2YXZWdExpYmZlQndaX1p3N0lXX0QtLVNmWnYxSDZ4R2FzRXo4UXhhSU8tZG5LRXgyUUtaTFHSAW5BVV95cUxPd1BiNlBKTExXY1A0MzQxQTNOZ3FZcGM3VFhrRFl5cUVCTjRQWl80Z05Fb2FUTjRqQktvT21tSkxPMzNCUTFwaVVoeDVCZEpqYjktVWgydmk1MFVPamx0Mnp1aUJoeWtOTjh4bFYydw?oc=5",
+      "published": "2026-12-24T13:44:15+09:00",
+      "topic": "경제·개발",
+      "group": "기타 매체"
+    },
+    {
+      "id": "9c279e2296676b129e82",
+      "title": "순천향대 천안병원·단국대 부속병원, 상급종합병원 지정",
+      "source": "광역행정신문",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAzeExLdUZkekxEY1FDRHJVMVExQTV5RzBFdTE4Q2c1TC1ZZ2hFWmxoNEhMa0RyTWpHSGZRR1dsUzliamZP?oc=5",
+      "published": "2026-12-24T13:37:00+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "4a893e087c9fe8748723",
+      "title": "천안시 2027년 상반기 731명 규모 정기인사 단행",
+      "source": "충청일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BUmRvNDRQZVlNWTFocV84NVpFTjh5QkF5ekdaR3o0N3UtZ05BbU1SbWRvUkk4S3l6R3pCdXVHbHFVeVZHWnI2MDByOHZRMlFadVh4VjZ2dzZIT0NvWmY2NFdGZmF4cW9qbG9WZ0JkeXI?oc=5",
+      "published": "2026-12-24T13:33:20+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "3c466f94e446ba8ac005",
+      "title": "관객 99만 모은 ‘글로벌·친환경·무장애’ 공식…천안흥타령춤축제, 3년 연속 충남 1위",
+      "source": "중부매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PVGxkVGF1TzZJYk1mNi1oNjcxa1Blc1V3ZHFiX1EzTFZxM1ByaGQtSVVSY29Da2dNOFZ5SzhxWlp0ZVBNZFRJX00tQkJzRV9LUEl2bGVRdTNvNGwybU53Q01hdXJ4NS1MOFHSAW5BVV95cUxOZ1pSY1l2QTZ2T0wzbjVjeVZuZ00zNUZlNVhmazNiQVd6N1NXRk1FOVlUcmRNdmJJSVRtR0ZNZ0p0Q0ZhRThhRC1aR3Rxc0V0YjcxMFNROXhZRUZqd0hqQTN1T0s2YU1JUFBmaXplZw?oc=5",
+      "published": "2026-12-24T13:15:45+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "47f80ae30092a85b8e22",
+      "title": "[인사] 천안시 2027년 상반기 정기인사 발령 명단(731명) > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1XZkR1cEZoZGlOd2Jfb0wyNzNXRTY4dTlvSV9WVlJZeTFCOGlnRDRKQk8yTDgzVzNPX0NVcV9yRlFpWk0?oc=5",
+      "published": "2026-12-24T12:48:09+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "de6336d5c688131fbb31",
+      "title": "동아제약 천안공장, '노사문화대상' 고용노동부 장관상 받아",
+      "source": "팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUOWlHREJIMncwQWN0YVdPQm5DR2ZnWWVqUmRiYzJxWHEzR3M4WlRjcTZTaGpOdEZzMUtBZG4zRkM5WWduYnRTd2RiUDlzdVFhV2R4MUxNbVpLbVBKWW9uNWw0dEo5bVNzWGp5OA?oc=5",
+      "published": "2026-12-24T12:42:01+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "3154d966fccc3ff847ba",
+      "title": "순천향대천안병원, 상급종합병원 재진입…충남 중증의료 중심으로 다시 우뚝",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GMDlhdW5rdVU5a2hnTWdvc3lyUnVucHZGNW9GMUZId0l6OGRpLVZ1VTFuaFZTNHhxdUlycElrSS1talRSMWpLMTB6OHFDbjZwRXdDdTZYT3VmQ2Fjc0JkcHRiTGtQN1Y4LWVrSVVwNzAwUQ?oc=5",
+      "published": "2026-12-24T12:38:50+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "58b73901c54debbdf515",
+      "title": "천안문화재단, 천안예술의전당 전시실·한뼘갤러리 참여자 모집",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11bk9qMFlhY1I4N1dGSC15QmlfUnVpR1JXSVU5cm90RG1NRm9EUmhMcmlpVkdDSDdmMXE5cTNDT3NRVG9ZdFhDeENwM09DWVM4c3lGQm92NzUzQm1zajRMeEZtY3dIRkxHTmJld3R5TnhBUQ?oc=5",
+      "published": "2026-12-24T12:37:08+09:00",
+      "topic": "문화·생활",
+      "group": "충청·지역"
+    },
+    {
+      "id": "c1fa3a28de8e1f076ee2",
+      "title": "천안 청수도서관, 겨울방학 원어민 영어작문 프로그램 운영",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02LVZNX0ZzVDMtNWxUS001YnZzdVRpRE4zS1RhR3QzeXp0UUtLT2pjdVBCQS1GdGhIMDhBQjVIdjhmYklvLUhMaktVZjlMbTBSYXJsWF82MDgwUnhxaHB0SGRQZ3lwd045cExPTHZyMjdwQQ?oc=5",
+      "published": "2026-12-24T12:35:49+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "3b6697cfbc0d9c5d3159",
+      "title": "태양오토바이, 천안시건강가정지원센터, 매년 이어지는 따뜻한 나눔 지역사회 취약·위기가족에 후원금 전달",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tM2ZiX2UxOTVIam9fLTBfa2JoY3RHN1VxcTVGV2FJUXZpSkhPNkp3b21LdTJzU3hobmNuNHBuWlAxYklDYWwyN2RURHZoZF9aN3VNRVBicHVvNkZhRnY5Z1ZwWmh4SEdFUVpQXzBnQ3k2Zw?oc=5",
+      "published": "2026-12-24T12:34:58+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "9e8907da67813343afcb",
+      "title": "천안시, ‘자원봉사센터’ 준공… 나눔·봉사 거점 마련",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9idHFLNHR4ZFVZWGN1MGZHV2c1OF81UDZrY2x6V0dqc3k5b3ZBbnQyMTVWYjV3MWJHMFhlYm85bFNETE1UTy1kVEV1NncyRjh0ZzVpenBQcTJqMVplVFRPMnFETVhwSjFfS0MtWjJzVW9IQQ?oc=5",
+      "published": "2026-12-24T12:34:34+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "fdaf1409b6bc286a8816",
+      "title": "천안시, 충남도 혁신업무 유공·공공서비스 혁신평가 우수기관 선정",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02em04T0NHc1FZaGhCejFNLWU0M3I5eUwyRHhrU3hWM2xtNWI0d0lCV0dPbG42bldGdkhQQ19MeFA1cWFnblNneDdldjJyX241TmMtc2pHNHdJNWxiVHdXczRIQTFyUi1xQWlhancyeGhwQQ?oc=5",
+      "published": "2026-12-24T12:31:59+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "3b2fb4e9c5c9089dd202",
+      "title": "천안시, 상반기 정기인사 731명…기획조정실장·양 구청장 교체 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5QN1N4c3hmQlBMWXQ1eW5hWmdqZ0FGVlhvR2FOWEVyS2Ffa1MtbFJNbmQ2Skl6c004VnI1dWVKUVhsZ0k?oc=5",
+      "published": "2026-12-24T12:28:05+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "7f62533346097f8753d8",
+      "title": "동아제약 천안공장, 노사문화대상 고용노동부장관상 수상",
+      "source": "약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mM1hhTF96R0F2VDFoSndZUFphQ19COGF0MXRYVnFfTzROR1lRSVROMVJKa05TUjVjUE04UzM2QjdhemlZLW5TWVliMjlZaWk2d2xKMEVRZV83VVR0TFlzR2hxcmtZYk9kdVR4MA?oc=5",
+      "published": "2026-12-24T12:28:00+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "ed968da407d164ef2837",
+      "title": "99만2000명 찾은 천안흥타령춤축제…충남 축제 평가 ‘3년 내리 1위’",
+      "source": "녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tREpZYThRZjlCTU5yY0huVGVxSnphYURuNmdzcTJuNDZYenhTeUVFa0laRHBPQmVhTXk5YXBqQlFkdFNrcjhTclhkTmZ6LTg2Q3dEd2Zua0Z2NDRTdENieDA4MkJlM1ZD?oc=5",
+      "published": "2026-12-24T12:26:04+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "adf58436d4adb584d3fa",
+      "title": "천안흥타령춤축제, 충남도 ‘2027년 1시군 1품 축제’ 평가 3년 연속 종합 1위",
+      "source": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqNEl4Nm1aR3dLM05EbjluZHJiWUJJOU8waHlDNV9iUFMtQmFPZ3hqUnRCaEItSUk5VzVNTXdDVXB2UUJhMFpoSlZlNUhmYldPcGhoZ0RCZFFBQURndEZHbmw2VGhKLWRKREE?oc=5",
+      "published": "2026-12-24T12:16:35+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "7069d558598da84306ec",
+      "title": "[기획②] 밥값 올려도 남는 게 없다?…천안 외식업계의 비용 구조 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE11MnZjX2JMemI2TExqeXhrTWZvOExRVkd5UW9UOUVSejA0bE40UjVZODJwWjVhRmlPZS1ya09mWUVoWVE?oc=5",
+      "published": "2026-12-24T11:47:17+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "fd340108110b22744072",
+      "title": "천안충무병원, '5주기 의료기관 인증' 획득",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLUUxMY285UUkzNTVIdW1wa2pINFIyZVB3OVBJMWdvTXFDRU5mNHBiMDlPQ0xnLWFoSDl6ZmVmMThZV2dkallXX1hMdXJCVW8zMWFZVlVkbWxDbDVYNEE1eTNrTQ?oc=5",
+      "published": "2026-12-24T11:40:17+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "251f39bfc22cefa8f54e",
+      "title": "[인사] 천안시, 2027년 상반기 정기인사 단행...731명 규모·116명 승진",
+      "source": "뉴스파고",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VWU00UVB6SlJEVnlQRUUwR2VSZXMyOHBFLVgxRENBdTNtSjJieDlqcFM4RU5KdXdDYzRVOUloN1BGNnJI?oc=5",
+      "published": "2026-12-24T11:37:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "f87e02a9ae0d86018021",
+      "title": "건양대병원, 상급종합병원 재지정…순천향대천안병원 재진입",
+      "source": "충청신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Sd1FGUlNDNGxxTmlNc3VOSUFSMWFGVFpfWWtYbUJhWHU3VmgxbW80NTFnSVVoLUpOUDVBbkdWUHlRRExvYjVBWl9IVTJMMHNiOWUtZkFqVlNUV1FSTHdsTDltcFVvb2tFdGfSAW5BVV95cUxNYnhsbXdpNlB3MlJWSExLOFBOT3M5NFlDOEVuYXcyNTBuWUI5WFNUa3h0NDlxZEFqRjN1ZHJoMEg0VDlFX3I2SHJZNkVnUUloeGdzTklYYmdDeWRlX1BYUGRJczBpUWl1QVVlMkt5dw?oc=5",
+      "published": "2026-12-24T11:26:17+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "24103a641f9add44ff1f",
+      "title": "황종헌 전)충남도 정무수석, 천안·충남 정치 행보 의지 밝혀",
+      "source": "광역행정신문",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uMHpBZjRCT0RsTWc3NkY3dkRtTmh0OExGYnJ6QXdzR093d1RTekMzcnp5aXQ4dGRvRUpkbkFldk9ZN2xu?oc=5",
+      "published": "2026-12-24T11:10:00+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
+    },
+    {
+      "id": "a35c26303e802d703146",
+      "title": "천안동남소방서, 성탄절·연말연시 특별경계근무 추진",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10NFBsZHNFWlowUWtCeFN4UE1JYXZJZ013VjRPeDNrZ0xrMEMtQUxyN2RMSkQ5TUZtZFdwbXlWd0ZXWUwtT3paNXVlOFlwRFhzOXBxcFZCeXhWVE1KZVFGaTVVMXM?oc=5",
+      "published": "2026-12-24T11:09:42+09:00",
+      "topic": "사건·안전",
+      "group": "충청·지역"
+    },
+    {
+      "id": "7de2bd49fa4b4b929ebe",
+      "title": "[기획] 공공기관 2곳 천안 이전…한기대 중심 국가 직업교육 기능 재편 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBFX2wxSnVVckRhOWdzTkxtMTE2Z25JcUNKR3JrdU9vRElMUldna1hsYjBnWVNDWWRQOG9zTHRNcDNlWWs?oc=5",
+      "published": "2026-12-24T10:53:45+09:00",
+      "topic": "교육·복지",
+      "group": "충청·지역"
+    },
+    {
+      "id": "a4f7f9af9e3782956afb",
+      "title": "[천안 24시] 흥타령춤축제, 3년 연속 충남 ‘1시군 1품 축제’ 평가 1위…차별화한 춤 콘텐츠 호평",
+      "source": "시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FSUYxWWp6VVB1amlveldIRnFGZnl6REx1SzRoS2prZUkwbEtYRVVMUjJPN29Kd01lbU4xUF9ueGJ1UVNOLWtFNGdZS19wRUpxdnRkcVVPOWh6Y2dFMjVLRjZ0d3Y5U0VhNFVJSFlBTdIBc0FVX3lxTE9TemVOM2s2bFdac3JOSE9UNDNRTWRxX28xWWFlZVRHd0ZtVkZBOFUzLXNRSl9pMTJBVU0tMk93VnMybmdFRFVpWHhTdlhoM292eXMwM0o2S1dEZ3Iwend5X1pjVmhwdTYtcllNSnJtZ3h0c0k?oc=5",
+      "published": "2026-12-24T10:45:00+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "ddf8545fe1360d3362ca",
+      "title": "천안시, 신방동에 지하 1층·지상 3층 규모 자원봉사센터 건립",
+      "source": "뉴스파고",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50NUFYeWl3VEdOZThnc3JJc2JlRURZelQwVWNic0pRQWdQU0s3SzFxR3ZyUFptcGZGVUxVNVVYWk81X3JJ?oc=5",
+      "published": "2026-12-24T10:34:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "acdbcf0f78bb39b69c9b",
+      "title": "천안시, 동식물 방역·방제 유공 정부포상서 전국 기관·단체 중 유일 대통령표창",
+      "source": "뉴스파고",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15eUwyU2pKVUZ2ajRMbFJpYy0xVVJlR1FIUXUweFJKb2lXWFF3SXN4M0laS3JXa0t3WVNtWkJPcmxJMVFm?oc=5",
+      "published": "2026-12-24T10:32:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "a5bb91fe093d71f1ee97",
+      "title": "이웃사랑산악회, 천안시 신방동 이웃돕기 성금 전달",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oNlFueDJObFp2TFk0aVJfVkJXMmtsbzIyeExFU1lVZHFjU3NVUEVtLTU1SU1idTluSjZvRjRvbE1QazZFSFdLZkZBU2lVd0p2Q2hHYUllMGhDY1pRck05b3RrWQ?oc=5",
+      "published": "2026-12-24T10:31:21+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "5d8ac6316c7b08b282f6",
+      "title": "천안지역 대학병원 2곳, 제6기 상급종합병원 동시 지정",
+      "source": "뉴데일리 충청세종",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRalFKZUloTjJvV25fNlJDX19VSU45RmFoZzhONzF5Mk9aamliUjFDQzZpSDdfRlB2OUk0Q2dtS1BRR3licTlabnV5MEFKZ1hmWmN1cU1PakVKZlFmM19faHU3amEwOUxJaXVsTTZacUc1dHRRUFl3S0d30gF_QVVfeXFMTnBfU003ZGNxdk0wZE4yRW5Fc2xzQVpUOFh5NUh0eWxNLWpxSDcwRVFMLU1ndnZjSUZfVEhFaUdIOU5IdzRuU0duRHZkNFpfb3h2ZFdKeVNLNU9uZ284RkNMX3JFQkVyZTlrZURHT1dBN3U1VGZrX1NndENldVdoUQ?oc=5",
+      "published": "2026-12-24T10:29:31+09:00",
+      "topic": "교육·복지",
+      "group": "기타 매체"
+    },
+    {
+      "id": "ddc7e8b85d88a9540f65",
+      "title": "설학수인 천안지회, 초록우산 ‘산타원정대’ 동참…후원금 100만원 전달 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5XWGR3RHgxa1pvVE1RanBUcXlIdlNnZTh0RmV4dVdIUjllNTdLWG9oVEMxNjk1cTVWOXVfR0ZDRHJPdFU?oc=5",
+      "published": "2026-12-24T10:29:29+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "f2940537637e8efb294d",
+      "title": "순천향대천안병원, 상급종합병원 재진입… 충남 중증의료 중심으로 다시 우뚝",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nU2FDeUtxcjNxTkh3cWxpNDZxWG1ZM09GOVY5MlBrVTIxZGN4QVVkdmFfclVhUEcyUk5WLV95aV92akdOODQxY0dCazBwMXBJaWZ3Yms5b3cwMlhsYkhsSFo2VQ?oc=5",
+      "published": "2026-12-24T10:28:12+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "b78b7a8701570783835b",
+      "title": "단국대병원·순천향대천안병원, 상급종합병원 지정…충남 중증의료 위상 강화",
+      "source": "굿모닝충청",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FenF5cXE5MExPVjRuWUpzdVZtS2JkY0JCZGZvNXlKSnZtVDNaVGNOVTBYRFlQWWN0QjFHekhUN0wtMllJRV94TUhvdlVmcUJqWEQwQnR3MlNmeXV3UlpkWU9IOFFKZWxwbXQ3YkxiLXNodw?oc=5",
+      "published": "2026-12-24T10:27:02+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "69e2a00f1d5ec2873aaf",
+      "title": "천안서북소방서, 패밀리주간보호센터 겨울철 화재예방 및 대피요령 교육 실시",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00SjhwZ0JaMDlrUlpueklIVUdWa3Z5NFlrUGV4c1BsX0VxUllpOGZab0ZqY2ozOFZZUF9faXVJMXppaXItTkY1eXlLSVhwaHl3ZXFaSm5yUXlOMXZlWlRhbkpWdw?oc=5",
+      "published": "2026-12-24T10:26:12+09:00",
+      "topic": "사건·안전",
+      "group": "충청·지역"
+    },
+    {
+      "id": "effd33b0296650c48ce5",
+      "title": "천안시, 지방재정대상 세입증대 분야 국무총리상 수상...인센티브 6억원도",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VMlNrQlgxdHFaNmxsV1pEeGgxZVBQV2lVeE1XS2tTeFZleFYxaTFGdHpPcFQ4ejlFaFpoZTNkTVNZak9WMWY0Y0c5Nk5RUUNraDk4d21fQ2ZRWGp3enpwb211WQ?oc=5",
+      "published": "2026-12-24T10:25:50+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "0b233630f989deb0316e",
+      "title": "천안법원, 중국서 마약 밀수하려 한 40대 남성 '징역형'",
+      "source": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTVFwZlFGbEE2T0kzX1FOLVU2ZExxSHkwNmxOaEtfRWtzN1pIMHg1cjU1NmV4X3Z4TkxrYnd3WWxmYk9VMmVSZmVvNDVaMV80dWZEWllXbXVSMC1zWGpfWFAwRi0?oc=5",
+      "published": "2026-12-24T10:25:21+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
       "id": "6340bcd7f0f6d27a2a98",
       "title": "이영재 천안시의원, 부성역(가칭) 신설 관련 간담회 개최",
       "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTM01wN2FkNnVGRFVMTUMxQTN4c016V0ZQWkNQaENTTzNkWUFMYnN3NnV4ZU1QVGdac2VQY1RUZEtQbG96bHpjWFA0OWxOTXBCTkJSSEVwY1lHN3ZpV1pkeDc5eDdJSlYyTmZzVQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81eXNsNVBHUWg4TVYwdE5hdFpHa2pHNDFqcllTN2ZVMFItSGp2NkVOVmxmVHdxZGcwMGFrMHUwNU5hTDU1X2VyNEFpdzZoYUtkcGNJeXJEYXlqc1lSS1FWNHEwWQ?oc=5",
       "published": "2026-12-24T10:23:55+09:00",
       "topic": "행정·정치",
+      "group": "충청·지역"
+    },
+    {
+      "id": "a5ca634d6ba55463a49b",
+      "title": "천안흥타령춤축제, 충남 대표 축제 평가 3년 연속 1위",
+      "source": "뉴데일리 충청세종",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12LVhBYTJaSktYQjZmNFJ3SXdtNWFUVE0tNkJMeld1dnJFZ0J3RmhYVkk5dHVrR1o2RDVxTURDYVFDZEtSSkNZQVF0T2ttR2FQTENFdzRRN0FBV3ppcU52M2NsQWRwdVdicEE5bGRfX2J1SVd4TktDYTlR0gF_QVVfeXFMUExaOVFOSzFEd1pscmN2cDVPZC1mWjlWVWx5T1NobWhuQU1uVG9EaS1nRHFiemRBZTVCRGh5YUU5MUZONmoydGN4VXdxQ0I1dUJBUG1odi1kd29MTGl2eVZqS1BYeTh5V1NoV3Q1bVNYSHB3NHMzZEFoXzRVdGxOaw?oc=5",
+      "published": "2026-12-24T10:16:18+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
+      "id": "ce289e9190ae226a334e",
+      "title": "천안시, 동식물 방역·방제 대통령 기관표창…전국 유일 수상 > 뉴스",
+      "source": "천안신문",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBFV0dRQkIwbm1mcGlPRGVncG1LdmNiUVdDaktxRFNvdXNkZFNLQ1RWZDl0OW1kSHFoLTBld3ljZF9nTjQ?oc=5",
+      "published": "2026-12-24T10:12:33+09:00",
+      "topic": "기타",
       "group": "충청·지역"
     },
     {
@@ -219,7 +880,7 @@
       "id": "b453a4395026126152a1",
       "title": "단국대병원·순천향대천안병원, 6기 상급종합병원 지정",
       "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nQWU2d1ZEajc3MDBieUhTM0hTLUR5TVNiLVF4MmhIdnU5UjhFOEEzcEUyNy1jTWpSNVk3Z1Y0NVN6bmdyaTdxS2NXTHgxOUVsaTlVYkloNFhieVNMdzczVg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Wa3BzazBqVVhpcFVqLUZHLS1QU2NJYnFXNmN5LWQxbkVyWUJnNGhpRmtjcnVvTjBqRDRRWjAxa3JMS3Z4TVliZ2YwRjY1eVpJOFg3MEFOSURPSjZENGZ6RWxqQmxXQVRHVmpWeEcxZmhHTi1FdV9NZNIBeEFVX3lxTE1Wa3BzazBqVVhpcFVqLUZHLS1QU2NJYnFXNmN5LWQxbkVyWUJnNGhpRmtjcnVvTjBqRDRRWjAxa3JMS3Z4TVliZ2YwRjY1eVpJOFg3MEFOSURPSjZENGZ6RWxqQmxXQVRHVmpWeEcxZmhHTi1FdV9NZA?oc=5",
       "published": "2026-12-24T10:06:16+09:00",
       "topic": "기타",
       "group": "중앙·통신"
@@ -246,7 +907,7 @@
       "id": "2703900816a7cdbab4d9",
       "title": "순천향대천안병원, 3년 만에 상급종합병원 복귀",
       "source": "세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VYTQwdkx6b1pNX1h3ekF6akNaUHNDMHZYdU8zcEFVTU5TYWIyeTJSZl9nY2VCQ2k1N1hmdk1rY3ctOE50OTJweGoxdGV0M0ZXRTJGemlXd2w?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lcGFtUzc5cXNYbjN5eWRVSFRXdXduNEc4dzlUYm1UTlFjbm5BUDJrUDMtWk1vNVJTc1NESGpnckFiYXVFb1RGb3RFS1d2b3hSYXI0anFFZ3dxMEY5V2RyYnpqUEFCcXRpLXZB?oc=5",
       "published": "2026-12-24T09:53:31+09:00",
       "topic": "기타",
       "group": "중앙·통신"
@@ -268,15 +929,6 @@
       "published": "2026-12-24T09:50:33+09:00",
       "topic": "행정·정치",
       "group": "충청·지역"
-    },
-    {
-      "id": "38d732ac90e80ed44d04",
-      "title": "순천향천안병원·제주대병원 등 6기 상급종병 47개소 지정",
-      "source": "의협신문",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MWTYzWld1SHVCdnFhWFZ2T1VlMTUxdk0yNnAzNnF5SXI1dmRJLXRPMzZQQ1RiQzF6Rkphck9EWk1vanVQVl9RZDVaUWtCRXJqdUpBNGdlYVBNbW1XbVp2ZnFzdm5UTXU3S19HRkVIbnFQZw?oc=5",
-      "published": "2026-12-24T09:47:46+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
     },
     {
       "id": "212e385166a00d63cf4b",
@@ -333,6 +985,15 @@
       "group": "충청·지역"
     },
     {
+      "id": "0ae45446a4de93fdf3e7",
+      "title": "동아제약 천안공장, 노사문화대상 고용노동부장관상 수상",
+      "source": "메디코파마",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wZWQwd0hqMHMxZDhPYVJNYkJWSkdmMUJPTS1QZHVzWjFsVEV5cVBJNXJWX2YyWlZVU2JyTXpsSlRQUTlkQXV2YklIUUtuV1o4TUFaR2R0VlB0T2FRekFvMV84U09xQUNuMS1HX09BQ2dyQQ?oc=5",
+      "published": "2026-12-24T09:24:39+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
+    },
+    {
       "id": "26fd4c793534288c689f",
       "title": "천안예술의전당 전시실·한뼘갤러리 참여자 모집",
       "source": "광역행정신문",
@@ -378,15 +1039,6 @@
       "group": "기타 매체"
     },
     {
-      "id": "b02d3e509b766cc173fd",
-      "title": "한남교 천안시체육회장, 민선 3기 당선…3선 연임",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRHlENDVqNy1iQ01fSkdVTGZGaTRCQzZqSlI4TlRUQmdyQmVieFE4WW5GOXVOaXdkVGpDcGYyNDd1LWRXazVDUFI1dUZjeG04SmJmLUFHd0hDSXZGV09kQ2hDcGR1UXl4QS1rZzhjT3U1RTQ?oc=5",
-      "published": "2026-12-24T09:01:57+09:00",
-      "topic": "문화·생활",
-      "group": "충청·지역"
-    },
-    {
       "id": "8e098e6bd4aab8e1f546",
       "title": "[천안소식] 천안흥타령춤축제, 충남 '1시군 1품 축제' 평가 1위",
       "source": "연합뉴스",
@@ -394,6 +1046,15 @@
       "published": "2026-12-24T09:00:55+09:00",
       "topic": "문화·생활",
       "group": "중앙·통신"
+    },
+    {
+      "id": "38d732ac90e80ed44d04",
+      "title": "순천향천안병원·제주대병원 등 6기 상급종병 47개소 지정",
+      "source": "의협신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MWTYzWld1SHVCdnFhWFZ2T1VlMTUxdk0yNnAzNnF5SXI1dmRJLXRPMzZQQ1RiQzF6Rkphck9EWk1vanVQVl9RZDVaUWtCRXJqdUpBNGdlYVBNbW1XbVp2ZnFzdm5UTXU3S19HRkVIbnFQZw?oc=5",
+      "published": "2026-12-24T09:00:00+09:00",
+      "topic": "기타",
+      "group": "기타 매체"
     },
     {
       "id": "db9a728e78c0fdb2f9ad",
@@ -1065,7 +1726,7 @@
       "id": "b64bef883cf39db65195",
       "title": "천안시, 내년 아동보육 예산 3210억 원 편성...돌봄·자립 지원 확대",
       "source": "뉴스파고",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14VGtMWDVmYVJKUlFmNDJzeUdjRWdBd0tqd2Zual9DZnJkQjhrWTZjLVJyVXFNaUVrRkQ4OHEwMVpybVJwNkZ5dVFiNVFLY1NWalE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pdnExcnd3cWRMcEVHQ29BTTl1SkVVVVFRcTZSYjlrUWI0dVRabl8yMmhmUU9wRVhEM3BXN2gxZHo2OU05?oc=5",
       "published": "2026-12-23T13:51:00+09:00",
       "topic": "행정·정치",
       "group": "충청·지역"
@@ -1443,7 +2104,7 @@
       "id": "16278c280442d26ab82a",
       "title": "천안프렌즈 '호두과장' 담요 이웃에 온기 전한다",
       "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JWU5TekdWUHVfUl82T0Z3LXVnU3BFNUt1U2pBbk5MeDF4SHhmTzJ2V0FYV2lJUUxxa2QtMUhSUFVWWGNybkoyU29zWm9xeVp5bGtERzBVUDVxVmwzX2RWVmNYTTdzTlhFUlJmNUpMSjg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jSDIwbktGakd0WlIxWVROd1FfYjBLZUt2dlQzTGxzMkdUTDB6MHhEM0VIbGZPWG90U3VoenpETU1fYzd1NTVGbnc1VmxXZGtGOE90eXRiQlpQblVaT05KVC1ZZGRDYm9JQ3loX1BVUQ?oc=5",
       "published": "2026-12-23T10:20:32+09:00",
       "topic": "기타",
       "group": "충청·지역"
@@ -1845,6 +2506,15 @@
       "group": "충청·지역"
     },
     {
+      "id": "b02d3e509b766cc173fd",
+      "title": "한남교 천안시체육회장, 민선 3기 당선…3선 연임",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRHlENDVqNy1iQ01fSkdVTGZGaTRCQzZqSlI4TlRUQmdyQmVieFE4WW5GOXVOaXdkVGpDcGYyNDd1LWRXazVDUFI1dUZjeG04SmJmLUFHd0hDSXZGV09kQ2hDcGR1UXl4QS1rZzhjT3U1RTQ?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "문화·생활",
+      "group": "충청·지역"
+    },
+    {
       "id": "531c48f693cee7e5b96a",
       "title": "[AI만평] 세금 먹는 천안시립합창단, 기본기·세대교체는 어디로?",
       "source": "뉴스파고",
@@ -1852,6 +2522,87 @@
       "published": "2026-12-22T17:00:00+09:00",
       "topic": "기타",
       "group": "충청·지역"
+    },
+    {
+      "id": "bdc978ac4a0bc1f50823",
+      "title": "천안시, 행정에 힘 더했다…기준인건비‘역대 최대’",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VY3k3OUJiNFBCQzl1d3NNY1ZLUFp5dkpnY2d4bjNyaXlpUEJLR2dSenZNbXlxU0VSNG80a191LUc0NmNTaFJ6WGxJNXoxbzJ1OXZVS2loaWoyakl2S1VmaW5MVjBtYWg4TjIxZG05TXFjcGM?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "bc06e70d3cf351b66a41",
+      "title": "천안흥타령춤축제, 3년 연속 충남 ‘1시군 1품 축제’ 평가 1위",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sYVR0SVN2S0FyVWhzelJmN25QUjM3dmVuZHYyMlpNRjFOc281OUJlNWFBTEF5SzkzLWxDSFdMZ3hFNF9WMzYwOTB4cllxVjdPN3hfd2lOYVAxRGpXTUZEOHducmlWOW9leFZ0ZmVZT2lQNEk?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "문화·생활",
+      "group": "충청·지역"
+    },
+    {
+      "id": "2c5cd4413948c965a052",
+      "title": "천안동남소방서, 성탄절·연말연시 특별경계근무 추진",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkTjMyM05nWjBaeXpvR2pHMkJVQ3dQSGZSNUttVUVEZEZuRmpSVFJVaFdRQVBaQXBUN2VzR0tDSjRDeC1raTVMYkFWZjFFZzVJUEJTcEN6QWFTdE0xcm53RWNIaWVxalo0bDFHSlA2NUFSWDg?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "사건·안전",
+      "group": "충청·지역"
+    },
+    {
+      "id": "77c0f26777f5191dc88d",
+      "title": "천안시, 성환 혁신구역 도시개발사업 용역 착수보고회 개최",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMEgyVkVLdlgtUkI3Qng0OVV1SGhpY1IxSU4yXy11Uy1xUkRoSWJhSS1wOVF0OVpnbWVQWWNXR1ZPcVdDSzZzdVlFaVpFTUNvZE5KUHNRQldnNDluemVuZzhiUGk2MW03SmpmMlpPMm95YWM?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "경제·개발",
+      "group": "충청·지역"
+    },
+    {
+      "id": "475a63f82b28004bf113",
+      "title": "천안시청소년복합커뮤니티센터, 천안시 학교와 지역사회가 함께 만든 학교연계사업 성과 공유",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16bjA3SlZsWlgtcVdReXdLYlVseURTNjNPNkdCZHN6S2hPSXpRMWZQMmROa0lHM3ZXaE04RG53a2VPRURiaU5ad2hDeHRZRm55RlBlZDc0ME5GN3BBdnpEM2RjNWVOMWFDQi1xMlBySk1rVFk?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "교육·복지",
+      "group": "충청·지역"
+    },
+    {
+      "id": "9a40f15c65327a697408",
+      "title": "JB주식회사-천안시주거복지종합지원센터, 취약계층 에너지복지 실현에 힘 모아",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJWDhLbWxoMmtlNFRVYnAtWW5XVmt6bFZ0OFZCaVFwSHo0cW9jOXhrUlFjRFQ0MzJCOWpsWjB4aE5OQl9UazlzUkg4MzRGRUY1eE5Rb2xBd2ljZWhqb0dtcDZqMG5VSmtsUUY0X0VINEJOcGM?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "교육·복지",
+      "group": "충청·지역"
+    },
+    {
+      "id": "a368432581b577c50bc7",
+      "title": "천안시, ‘동식물 방역·방제 유공’ 대통령 기관표창 수상",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Gdi1qaDVkT1htbGRNTGp2dDRNM0QxelFLVEN2SDJXYkYtX0xSbEQwcy1GTkpwbGJaNjdNb2dzWWtYb1p6MjZKOEhNZ1ROSzlOdUhGd19iY1VfbG9uUGhfMF9nXzU1azM3N0ZDS2tac2Z2dUE?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "fb4d1c33d6ecd69e6580",
+      "title": "충남대·건양대병원 상급종합병원 재지정… 순천향대 천안병원 신규 지정",
+      "source": "충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XeFhtUmsxMVg1UGJPS0ZhRVg1bk94QUd2V25RaVc0WkQyS1J6NVVJTFdSNU1qV3lWcmlLZFl4TnFvekdZZDlLeGpEV3BDSG1ZZlhQV2Q4WmsxdnVYck5uZXk3SVdnelZUSFlNa2ZDOHIxZ1U?oc=5",
+      "published": "2026-12-22T17:00:00+09:00",
+      "topic": "기타",
+      "group": "충청·지역"
+    },
+    {
+      "id": "149603c305e8f0dd31c1",
+      "title": "천안문화재단, 2026 제야 행사 개최",
+      "source": "대전시티저널",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ydzhkdkNsQjZid0Z3OExvRnZDOFZlMER4XzBQQ1p2TElxQkFvaTZqTlFCX21pT1FtT0VnM2JfMGRVLU90SFlob21yUGRFTlZpX0s4Y0V3eUpUaDN2VVdmX2V2VW1PUQ?oc=5",
+      "published": "2026-12-22T16:59:33+09:00",
+      "topic": "문화·생활",
+      "group": "기타 매체"
     },
     {
       "id": "5bfeef5c67054272bcda",
@@ -1902,7 +2653,7 @@
       "id": "f4e62905f380177ca0e3",
       "title": "천안 노동청, 공동주택 경비·미화 노동자 휴게시설 점검",
       "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MWEJMTVRhRjFGZjdPUkdFZmhLck1mY19MVGk0SWdPODlqZ3hybTZSYWpKZ0RBWThWazlBekQ2UVE2YUhMbUVpeU1YZTh4bElMR003S2JvekNubkc5ODNlQ1JCd1dwR1pfQkZGcGM4d182MFBjWEhVc9IBeEFVX3lxTE1MWEJMTVRhRjFGZjdPUkdFZmhLck1mY19MVGk0SWdPODlqZ3hybTZSYWpKZ0RBWThWazlBekQ2UVE2YUhMbUVpeU1YZTh4bElMR003S2JvekNubkc5ODNlQ1JCd1dwR1pfQkZGcGM4d182MFBjWEhVcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PT0VXbjVGX05vZE9oU2h0NFFHbUpCVFllREU2cUI0VTZCczZEZFVCekVrQkdOc05vb1NkMDc2RkFlY3h1LWtiZ2JQcGgweGJMVUJtb2ZJTDZqcEJvTkVzY9IBeEFVX3lxTE1MWEJMTVRhRjFGZjdPUkdFZmhLck1mY19MVGk0SWdPODlqZ3hybTZSYWpKZ0RBWThWazlBekQ2UVE2YUhMbUVpeU1YZTh4bElMR003S2JvekNubkc5ODNlQ1JCd1dwR1pfQkZGcGM4d182MFBjWEhVcw?oc=5",
       "published": "2026-12-22T16:27:48+09:00",
       "topic": "기타",
       "group": "중앙·통신"
@@ -1950,6 +2701,15 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OUVdFRzI5MWZDUmpXbC10TmlWZ3dZS1ZUMEs1TkNUd0JQNEtJd2hRSThaeXVQMGhzanNFUF9wOC1LbUU?oc=5",
       "published": "2026-12-22T15:56:00+09:00",
       "topic": "경제·개발",
+      "group": "충청·지역"
+    },
+    {
+      "id": "c2a6b1070ccd2c9af302",
+      "title": "산통부, 충남경제자유구역 신규 지정 6년 만에 열려…동천안·아산인주 등 4개 지구 확정",
+      "source": "뉴스파고",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uQ055MVlNTFNPSUptbmtFSWhLTXFNbzRjQ1VjWFBkN1YwNDNKNWJBdHlVM3BGbjJSZGtNZ0RyOUFqVlZu?oc=5",
+      "published": "2026-12-22T15:54:00+09:00",
+      "topic": "기타",
       "group": "충청·지역"
     },
     {
@@ -2802,7 +3562,7 @@
       "id": "6c04385a92d324914b77",
       "title": "충남도 경제자유구역 신규 지정…천안·아산·서산·당진 4개 지구 253만 평 확정",
       "source": "뉴스파고",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8ydHZFX0xfdDFfaU4tZDBSN3R6bXRMbjJ3WTFGMWlQdUpZdUF2anZ3OXp1eXZGZUZvb3FKS3dKRkc1MjY2?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BSS1sY0REbkp1NjNoNUhWYzQ4OUU2VkNKV0RXT1V0bk94WVk2LU1Da25tYlBTSG1QWDgxc2xTQndYYTdHVXc?oc=5",
       "published": "2026-12-21T17:36:00+09:00",
       "topic": "기타",
       "group": "충청·지역"
@@ -4674,8 +5434,8 @@
       "id": "cc9c75f9b4d2339cf318",
       "title": "'천안 떠나는' 김석필 부시장…\"함께 해 행복했다\"",
       "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnblM0el9TMFhvSlAzeWJXU1BaM0NJLTc1TzVsOFZYQ1dTNU1EbERFVXhIWnZLbXhITldOdkxOSUZUQlBFVHhmUWFtdGZVcThfX3luLXFDeGNNUDFKY3VxMlpCekRya0ZfS1pSczVfWnJNU2ZNbV9WNdIBeEFVX3lxTFBnblM0el9TMFhvSlAzeWJXU1BaM0NJLTc1TzVsOFZYQ1dTNU1EbERFVXhIWnZLbXhITldOdkxOSUZUQlBFVHhmUWFtdGZVcThfX3luLXFDeGNNUDFKY3VxMlpCekRya0ZfS1pSczVfWnJNU2ZNbV9WNQ?oc=5",
-      "published": "2026-12-18T15:53:28+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lcDFCdkZzeTUwc3hHZjBvYk1CdnU2Sl9nMmZNcVdVUGVuVkdteGJqRjg0Tm84NWh3YllEOE9DcURVQWxtUEtJUEZwVjVOYWlrczV2MFhCXzZTeEpZQWtyZdIBeEFVX3lxTFBnblM0el9TMFhvSlAzeWJXU1BaM0NJLTc1TzVsOFZYQ1dTNU1EbERFVXhIWnZLbXhITldOdkxOSUZUQlBFVHhmUWFtdGZVcThfX3luLXFDeGNNUDFKY3VxMlpCekRya0ZfS1pSczVfWnJNU2ZNbV9WNQ?oc=5",
+      "published": "2026-12-18T15:46:24+09:00",
       "topic": "행정·정치",
       "group": "중앙·통신"
     },
@@ -24298,960 +25058,6 @@
       "published": "2026-11-25T10:23:17+09:00",
       "topic": "교육·복지",
       "group": "충청·지역"
-    },
-    {
-      "id": "2c556a6e4245f8132023",
-      "title": "천안시 ‘아침시장실’, 시민 제안 시정 반영…내년 상시 운영 추진 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1TMGRiT1dmakY5eWUtc01MZnlqVVVRQ2ozb29kbWU0eVZWN3hoZndCc2kyZVl2NTg4Y0N0OHBVRDA2Wk0?oc=5",
-      "published": "2026-11-25T10:15:49+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "8af5686d5351e50030b2",
-      "title": "천안시, 아침시장실 4차례 운영…시민 정책제안 10건 논의",
-      "source": "뉴스파고",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXQmRReHE0MDdEX3ZUZGVubWdfWmtCSHBXVkNWMGJ4NGRYVWM0X25VSS1IUlpWS1ZrZ3otY3NoVGs4RVMzS2pxSWVNamJqYmhDUHc?oc=5",
-      "published": "2026-11-25T10:07:00+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "57203baec337a357781c",
-      "title": "[사설] 국립치의학연구원 천안 유치 당위성과 과제",
-      "source": "충청신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0bU5kcXhOMUYzNHg1ZmJvRjA1SnRGamhfcko0N01GX1gtTFhyTWtUV21RVUx3WnRUMkRaUF9zVl9peFFIb29iZy12dmxFYUhCUjdmclJzOXlxM0gxME1uLTRodXhNVHU4MnfSAW5BVV95cUxOeWZwVHZsSk01cTNxakk2cV8zeU5ZbldERXVTQ00wWWtoRlZaZ2NMWFA0RURyNzlaUWtEUDgxVHlJQklHbktvSno2QWJ6VEpiS2tnSV9rZVZoXzZVa0pIajZ4WnlkaVNsQmd3bV9GQQ?oc=5",
-      "published": "2026-11-25T10:04:25+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "f06db66882994ca1f894",
-      "title": "천안시 아침시장실 소통 행정 정착 '시민 제안 시정 변화로'",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JWVBjc3FnVzVmUjhUZFYxb1d3cVFwSU9hT3ZpWE9VLWFtSDhxYmR1TDZjMWxjVmZpYmhUdFNJZTVPNUJsZVFxUzdnWXAzQzV2RXNyMWVINUhrTFZpSjUxMm1Wa1R2NFJobTBvSUhsRmU?oc=5",
-      "published": "2026-11-25T10:00:58+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "8b38ed8f7b2ffeabfa72",
-      "title": "결원 119명·휴직 170여 명…천안시 136명 증원에 인력 운영 실태 도마 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ZSmlqLWd5ZkZIeEhVTEl3MzBCa3lDbGk0Z1lXeFFqUHJBUWROTWxKcERHZlpqcHcydkhRWVZkdnJrRm8?oc=5",
-      "published": "2026-11-25T09:56:19+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "b01ce915e2a67a36333a",
-      "title": "천안시 공무원 136명 늘리는데 농업 지도직은 2명 감원…시의회 우려 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10RWx0ZmxPRUNvV3RyNzhqY3lUYnNrZnJWeVZUUHRFdVBzZjVTVUtfZTNCcGtYZlVXNjByNkFyb0RYZXc?oc=5",
-      "published": "2026-11-25T09:51:58+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "7aaefacd664f840b65e1",
-      "title": "백석대-백석문화대, 천안시민과 함께하는 ‘크리스마스 트리 점등식’ 열어",
-      "source": "한국대학신문",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82WXRNMGlKQTBWeTNIelVVRDd5VnRyYVdZbmxFaWJBNFQ0X2E0LWZEUzFNdzNKaEtHLUE5enVFYVd2em8tV1hzMUZPd3pmMTRVNE5zaUNTSFE3UXBJb2E5SDkwWXlRZw?oc=5",
-      "published": "2026-11-25T09:51:49+09:00",
-      "topic": "문화·생활",
-      "group": "기타 매체"
-    },
-    {
-      "id": "54d51e34010c91c5f29d",
-      "title": "순천향대 천안병원 관상동맥우회술 적정성 평가 1등급 획득",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Z0xydTlvaVdYcGxPM0g5bV9qcXFSWF81SzY5SVVLdjdxbFNfWnBWMW1JTDNkbDJOWnJSakNURUVBdHpWOXNsbV9sdGFjWWlqOG40U2p3TFFhV2JHR09HWFNLc0JsRVgxdl9JcmlYWkM?oc=5",
-      "published": "2026-11-25T09:50:39+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "9d03ab6cbb359a371403",
-      "title": "'아침시장실' 4번째 연 장기수 천안시장…9월부터 정책제안 10건",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ybXpZcmZqRTN4dlJOTGRlWVZFdWJpSDlremFreHVlZ1VhYmdOR2VDZVMyQlhnbGZFS3R2U0o5QWhIblpjaDFsaTd5WmdnMXBJbi0wYjNBdVJpalQ4c1J1TdIBeEFVX3lxTE9xWDFxR3lxRjVPMXJxS08zbWxzdVBudFBNc1R6a01pbzBCR0sxZFhSLUpscVRYajJDWFdTRDJuWUtUUE1fT2RRdXBhYlk0Y0hhR0dxbVV5bVRoM0RBb2JIUUE0WWgwbkJweEF1MjB2ZGR3WEJLNTNoSg?oc=5",
-      "published": "2026-11-25T09:46:16+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "9198cc3e23206dec5a35",
-      "title": "[천안-동정 및 행사] 11월 26일",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EYlZvYlI1YkotTGZFNzRhRXI5Z3B2cWxCWlJLOFdqX1UxMzhSc1Q3ZjVMTjFvR1RCc2pyY2ZmUllscmxJUUpjN3BSTWdNU2V6ZjZoRzR5b2txZFo2U3JodUYyNWpPT1VpTW1Sc01sTXM?oc=5",
-      "published": "2026-11-25T09:45:46+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "39dd544c5693a20644cf",
-      "title": "대전노동청장·천안지청장 합동점검, 노동감독관 일제점검 실시 “사각지대는 없다”",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMRXAwejNKUENwV2VCVHJsQWgzVVNOTlRYb213TlRaelJGdHdPamg4NVpkZEljbEo4TkdpbXZHUm1KRmFMUGhRbU4xOHpwbFlwNzg3dGdlcUhNZXFsYVJCM21SaVFNbjR1ZXVuRlFTVlQ0c2c?oc=5",
-      "published": "2026-11-25T09:18:02+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "2a1b9f699badf6fc53d4",
-      "title": "천안시 아침시장실 소통 행정 정착…시정 변화 이끌어",
-      "source": "C뉴스041",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMU1xZ09uMjNkbWw3aklKT1dUU0lTY19HY2VTWEFzUzBmWVFRR2N4QlZVVWlETGpMV0I4LVJzcE5kQU1lWUNEYTVOQzRzQy0wdTFibVJqN09OelNlby1mb29TaWRha2kwYWpnSWxSZTZnS0VXVVczWTVqcVY5MHhMblZn?oc=5",
-      "published": "2026-11-25T09:18:00+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "308414e6c9cb8a1c45a7",
-      "title": "“부서 공간 부족하다는데”…천안시 정책보좌관 사무실 과다 지적 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9acVZ6NG1uVmN4Ylg2MGtURE1vMVZNc1pGeW8xa2xSQVFwc3k5bDNIZjdMbHg1SE84NmE5MlEwVUhxUzQ?oc=5",
-      "published": "2026-11-25T09:14:27+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "7e9f5caee070e8600f5e",
-      "title": "동원로엑스, 천안 물류센터에 로봇·AI 도입",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SOHdXTkRkdFJzdWpfYkpkSG42MWhjM0NGYko1am5BY1gwVERPeFJWcmg5Y1pNZHY1dWtJcDNodlM5ZEFBNkxyNmpaX3FRWFRHclZnWFlrajc4UTFq?oc=5",
-      "published": "2026-11-25T08:22:00+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "95d243b6ea8f34daf799",
-      "title": "천안우체국, 천안시 백석동 취약계층 생필품 후원",
-      "source": "굿뉴스365",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IcnZnSmVJQ3JUdFZoTTl3RE5LdE1COFkwZVY4QlA4OUVQSUFTdU1xSTI2QWlWQlYtVWh6Sy1GbmpMLV8xWHlQT25mUFNuN09VcVNOcF9lVWt5M0paMXVNRTZLNVM2ZjA5SjRnZ0g0b2hOQThFQ1E?oc=5",
-      "published": "2026-11-25T08:04:00+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "55b5322817e6b62eb122",
-      "title": "[아침 뉴스픽] 25일 충남…천안 조정교부금 지급 지연·아산 예산 2조1551억 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1uRVpGMEFNQkNzLTQxNVF2SE0wS3BaMUZFTy1VekEwX1pmTHNFcWpZTG92MHkydHZkS3pGLUFsZWhoNE0?oc=5",
-      "published": "2026-11-25T06:28:38+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "56ce0739137b996371f8",
-      "title": "순천향대천안병원, 권역심뇌혈관질환센터 재지정 및 우수기관 선정",
-      "source": "의학신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFcmlPTl9qdUZRaVZHUExmMDFaOHFpR1NYMlRhY0xLblhOcTZhTkhHSmxSeU00UjFraXpBS1gwYmNXa2JSbldxWHJEZjVBekdPU2JkN3dPTlEtZlJROWJpek1EUFJHekZnQVE?oc=5",
-      "published": "2026-11-25T05:57:57+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "ede131e5f11dc9041d0a",
-      "title": "천안시, 전국 최초 청소차량 활용 이면도로 제설 시스템 가동 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5obTlFdkxlRVUtQUVZUEMxNTFZNWtXOXpVd0gtRjNPdkQweXZQb1BOVzctTGdMN3RWSFRiWF8tTjlSMVk?oc=5",
-      "published": "2026-11-24T23:25:34+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "71256930e2ffebaeeae7",
-      "title": "천안시, 청소차량 활용, 이면도로 제설작업 추진",
-      "source": "충청뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50RVVKcGNsYmJYZGxIckxzSmZTYlMtWjNrNVU5VUVvOHZ0aDJnT0lNWUZHR2lkcmswYmFJLVlMclkzZFpTNGJXXzdReWEwalBMQ2dMZGlUbm4zNEFscFBMOFU5Wll5VWs?oc=5",
-      "published": "2026-11-24T23:14:05+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "c38e9becdc8e70860a94",
-      "title": "신천지 천안교회 “어르신 인생의 가장 아름다운 순간, 사진에 담다”",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ1FIQkpTVUFMTzBnMGtPbDNOaG1Ld0c4a1RwLWRDNWZFWU5VS29NOE9CV2FLVHk1QklEd3hoQnF4cXNfVXpnZE52ZnEzN1RLZWQ3dUhybV9jcHhqb0pMb291dE8tZGdGU2lZQmJtbXZtWGNfZEtVMnNQSGpFVTVva2E4cldvLUlvZm9RdG1XazdsZw?oc=5",
-      "published": "2026-11-24T21:38:02+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "b92f144171b344f48096",
-      "title": "천안 농산물, 기업 급식으로 소비처 확대…농가 판로 넓힌다 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1rbDZKdlNIRDVBTWE5Mm1GemtVdlprQ1lmQWJMS2haUTNBRkhULUNEbmlKUnRSOXdvOWNHcWI1elMwRU0?oc=5",
-      "published": "2026-11-24T20:48:49+09:00",
-      "topic": "경제·개발",
-      "group": "충청·지역"
-    },
-    {
-      "id": "b06b8758dbe0e28e2823",
-      "title": "장기수 천안시장, 천안·아산 행정통합보다 생활권 통합 우선 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sSThib0JMUUc1TlBKLWxmd2MxX3VSZEhNalhnaW1OdkFnUGtFbkRod1d2Z1dRbGh4bTVYRTJRODhCNFk?oc=5",
-      "published": "2026-11-24T19:24:50+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "149fed5554eeee9d2e6d",
-      "title": "충효예 충청정신 기본계획 공유…충남도, 천안 도민설명회에 100여 명 참석",
-      "source": "타파인",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sU1BvWUZ6RHNDSzg5Z0MzclQ1ZGg0eE5KcUNxczBXaG0zbnhkdDZkTGphbmpJbjNDVkoyb3pzNzRvNkktNGljb0hxU1ZMYnQyYm9xZEhOTy0zNldKVlE?oc=5",
-      "published": "2026-11-24T18:52:47+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "57f31fe727ae7a1dcea6",
-      "title": "정선희 시의원, 천안복지재단 이사장 공석시 내부규정 미이행 지적",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qQjdLLUMxdUhjZ1FmY05jQ0J6TDhmbTFzVVlQdmlsU2VxNnNXT3BBYl9YZm84THFITEZKc000TlJUSHJQYXJKZloydmJFTHBIbFpDUU1UZ0ZGd3lHUGFZa1BOYlI2eDJmZElUVFloZjBYTjBSeDgzVdIBeEFVX3lxTE5qQjdLLUMxdUhjZ1FmY05jQ0J6TDhmbTFzVVlQdmlsU2VxNnNXT3BBYl9YZm84THFITEZKc000TlJUSHJQYXJKZloydmJFTHBIbFpDUU1UZ0ZGd3lHUGFZa1BOYlI2eDJmZElUVFloZjBYTjBSeDgzVQ?oc=5",
-      "published": "2026-11-24T18:18:13+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "e5e4414f487047bf3698",
-      "title": "[단독] 쇠사슬 묶여 숨진 ‘천안 11세 아동’ 세 번이나 조사하고도 못 구했다",
-      "source": "세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DMWJ5RWI4MkdqdzdHaTlSWmNMWmNxQkpmZ3dRY3l3ZTBpX1RubndHVEl0Y3MzVm9fYzFtZWwtWFNWS1E0MFdPQ3VDWHZwNjRhVmVaYzFUZkTSAVRBVV95cUxOSEZJT1UxNjlaQjdyMUs1WEpid2h4bVZGOE9QRmQzaWs5NVQyNFRLQXgwVXBhc3F0OU5yeDJZSDlnRzg5X0NnNnVpYkxWaGdRQ2swMHU?oc=5",
-      "published": "2026-11-24T18:12:48+09:00",
-      "topic": "기타",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "3c58b61a2468086b8b5a",
-      "title": "[행감] 천안시, 충남도 교부금 699억원 못 받아…지방채 발행으로 대응 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA3dGU2NGRsWmdjYXBwVWJlcGpadVFjLXl6dTBiU3RLbWRmYTNJdXZxOXZNOHZEckVOQlAyWjRhYVJ4ODQ?oc=5",
-      "published": "2026-11-24T17:50:43+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "cd89651d17953f7cf743",
-      "title": "순천향대천안병원, 상생형 공동직장어린이집 선정돼 건립 추진",
-      "source": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YVlNOTUs3Z1d6NjFpRDZKVjYtWnBIWEpyQ0p3NHZUMlJCN2RSSjdQRHhBX1laTU5VbFNYMUVrT2VKbUI4Z0x6bHZkTzZwa2E2b0gxaS1SQnlmREI2emo0LTdELXc?oc=5",
-      "published": "2026-11-24T17:37:30+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "066954b10573279a8765",
-      "title": "단국대 천안캠퍼스 사회봉사단, 지역사회에 ‘사랑의 김장김치·쌀’ 전달",
-      "source": "단국대학교",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jMEZORDdxYl9lQkd6cmdrdUoyY245ejZOMGQxVDhCR0VvMVpTV0k0MnBMU2hyZ1JqVE9iUzVTN0NiQ056VkJpaGtrdDhZNkFkR1luSndibVU2aXpKUTNpckc2X2haTTdLR2tjeURDVQ?oc=5",
-      "published": "2026-11-24T17:33:25+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "812b8c0196ceedfd7864",
-      "title": "천안조공법인, (주)푸르온에서 '천안을 맛보다' 개최",
-      "source": "엠뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaS1RmcWNjOGs0VWJLTDc1NjdYSzlpdnJhT242NjVDM2ZHYVZfOGNzUnBYcE02RlF5SE5fM2cyd3lLV3BSbWFnOW05UV9PdW1yVHl2YmI4SURuQThpVHByMGJBb3ROdw?oc=5",
-      "published": "2026-11-24T17:32:04+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "18b83933ba7704a87ee8",
-      "title": "천안시, '2026 C-STAR 인사이트 투어'로 제조기업과 스타트업 교류",
-      "source": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5od3d3cjBvS3VIT0NwRUNTTVJnUFdaeUpteUE0X3U2N0MzQkxOVjcwYk1TNUtJTC1ybmN2MF9VQmFBMzlyMV85QUpKVGphendTQS1sZkVqcnlBOEJoSkgxZlFOY20?oc=5",
-      "published": "2026-11-24T17:28:17+09:00",
-      "topic": "경제·개발",
-      "group": "기타 매체"
-    },
-    {
-      "id": "12643b245829b1de5a5d",
-      "title": "[행감] 천안시 규제 개선 건의 13건 중 1건 수용…행정 성과 실효성 도마 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBheUFRdTdFUHV4S3FhT0Z1Smp1Y1ZHMWduX285ZTN6dkFQX3ozTm1zZ2lVR09VSkpLbm0ta090REZKWjg?oc=5",
-      "published": "2026-11-24T17:28:15+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "77b957e9f5fb78058519",
-      "title": "천안복지재단, 취약계층 먹거리 ‘그냥드림’ 확대",
-      "source": "서울일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tUTZwb0ZlNVg5UkxNTW1TZ29Vd1FCUWF1emdXdHBxUTFjTTU5VkxDeU9qdXZXOGdYb21NbFRyUkF0R1EyZWlRRnpxd0UwTW53M0s1UDQ2OGVkVlV1SVFKTVJ2Ml9fb1FKSmxMZdIBb0FVX3lxTE44ZmJIT0E4VURPMTFCMFlKbk9faDZWNTk5S3lRVzJxZTZtcnNYcjl6alYtYWQ2N3FMdEhhb19oRG04Q0VRRXl0NUY4cnJhMHVfSVhVQ20tNHVSQmdZZlpEelZvRHFMYVc1WUNEb0Jldw?oc=5",
-      "published": "2026-11-24T17:22:23+09:00",
-      "topic": "교육·복지",
-      "group": "기타 매체"
-    },
-    {
-      "id": "38428af83eb2a30e54ac",
-      "title": "[기획] 충남도정 현안과 전망 ③｜국립치의학연구원 천안 설립",
-      "source": "충청신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CaktSSEVMUzdzSEJoSEJJN3FTbTdXX2NnSTM5Nk1VU1ZYaWlEbHhnQmdnZXBsNnd1Slh1X1VsODRRNW1sNV8ybURfY0dyRDZpWno0TzVqdWhGUU51YmRFU1l1dFlFQW44dlHSAW5BVV95cUxOWThQREd5MllBMXp0Z2dNbzRHYmFBZjdiWGtaVWE0WTdNZU9jVUNZQnJnbnhTNzBGaWs1Z01GYklQWlh4eGRiRjF2bHgwVlM4QzZvWV8zdnpMbnpvV21RVFg3amEwaU1qanB0OGhZdw?oc=5",
-      "published": "2026-11-24T17:08:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "7696ed953f114f89f40f",
-      "title": "천안시 청소차량·환경미화원 투입해 이면도로·골목길 제설 가동",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rOEVXVXhCX1ZlcExLZi1HVE8yOW02ZFVHS0tnS0tvVTFMRjMzb2FvRHgzSXlEbGZ6V3ZFQ1RrWkNDSnZINWhjWTkxRWVFckZ3bjktWUdycXFiYmlYSGlPNHlWX3hkUFBUUGhzODNhaDU?oc=5",
-      "published": "2026-11-24T17:04:27+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "a5c46e264f04764615e2",
-      "title": "천안동남소방서, 건조한 겨울철 산불 예방수칙 홍보",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yWm1jdWJucl94dE9YbTlvYVlyRktZd3BKakVjUXpsbmlSRDVGekxDMzdERmxfaWRoSTlCLTZVVFRLQi0taXlHblR6dXBNOG90cXhiQ1ZpRnI4RU9rWWxlQWE2MUd0Z3QxMEx2cHQ5NHBYQjA?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "사건·안전",
-      "group": "충청·지역"
-    },
-    {
-      "id": "81cb79c393cbc6e1e0a1",
-      "title": "천안시육아종합지원센터 2026년 어린이집 우수사례 공모전 시상식 개최",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZM24ydk52WkRiRERTY1g2d043T2pYQms5a25Zc3dNMkM4THh1ck5SX2drR0ladkQybUVRM2wzZnJ5ZmMtVTZmLWhWNldJak1PWWhmREhuZ3RYXzhMaDEtWmgtSlI4M0VwN3ZLLUg1TzU?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "0b06b025227afe6b74e8",
-      "title": "천안시 내년 소셜미디어 서포터즈 27명 모집",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56cHh5YVZ3YzBHRDdrTFlfS3YxLTNwX3JNZlVEV3A4NkxqY0hpdlNrWXY0Z2U3Sks5OVpESTB1NlJzVFVIM0c5eXZLYzZYSHJZUUp2Nl9FNnhDYnhhVEdtYVY4WDlKclMtTURmN2ptVVU?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "49b54693469b3d1bf43a",
-      "title": "천안시의회 배관중 의원 천안역 증개축 사업관리 강화 및 주변 개발사업 연계 촉구",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GNVZUTkpSSmxuM09zRV9zaGxzLU1DTk5LN0Q5TXlFLUdVVUU3aWNBU3hDVE8zdFBsMHg4YXhfc3NiQUtBSnN0UXY0cGlMS21OU1RnaVJwb3V4Rmk1SldpaDJiZXU4bE9lQXJfTm56ZmM?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "b98df088e31540c1930d",
-      "title": "천안시 부성역 신설 부담만 가중",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HOW85cU44bWdMaVE4c3pjbG0ydDBUZXpLSWtOMTNoZzkwVnh4V0pmejVXOEJpWWVFNFltVDdmcmZjdk0tbE1XMk1pUTQzQ080R2ltTU1PaFRST0l2TVE4eXo3VFgzbmRlVnhLN3RUWl8?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "ced463b9900331e5b9e8",
-      "title": "[천안-동정 및 행사] 11월 27~29일",
-      "source": "충청일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zc2ZNNVl2LVE4ZnNSR2IxWW5naHJveGN2aTZoMGNnSEE3NzV6MG9UWWdqTkxIZENWMDk0VGIzTTJyeEdaVm45Y3FjUm9HVC1vVFN2ZHdtMEsyQ0I1SFlpbzVCS2plWXFLWWs2OEpCb0Q?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "6b70e40d931174f6dfe4",
-      "title": "천안 아우내도서관, 12월 ‘책과 함께하는 크리스마스 이야기’ 운영",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EeHhuU0lFN3FzSjRFc0MtOEdLTTlXYVpsM2w5NmFLNnlDNDJkYlB5cEVYeERJdjNaWFRacml6M0o0U1MxMWg0aVRlX3N3ampJdnlKQy05LUJ4cnltWHEyY3FqVE5HVzhrUV8xeGZQZ2ZHXzg?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "10b9b3b8b714265c8407",
-      "title": "천안시, ‘호반써밋센트럴파크Ⅰ’ 동남구 제20호 금연아파트 지정",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCVzFCR0tTb2pfTHFXVEYwNW1QZXdNMDVfcFM3MUNJUTl4Nl9WdGhFU0piUjk0YkVrNVQ2UWhnU2MtODNyT3ZydloyUW5hckFidldIampkbHVGYjVkUXN5b29BYTlrUlVmUXJwb3RTOHlxd2c?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "경제·개발",
-      "group": "충청·지역"
-    },
-    {
-      "id": "60622c5137e09f0f74c9",
-      "title": "천안시청소년복합커뮤니티센터, 찾아가는 미디어 리터러시 교육 운영",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRWRaSWNsc3g5NTZUdllEMmtuODR5eEFkSi1yWG1TUXlqUzlXUGNDVDRjSC1LM0tvZ1dBYlQ1M2IwRmhWNExkdldrU3dXTVEweS1zOUMyeHAzd2ZpOEotZEhaQVBYQ3FvWlVnVFR2SlNYLUU?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "교육·복지",
-      "group": "충청·지역"
-    },
-    {
-      "id": "2f7100f322ce90a0d77e",
-      "title": "충남사회서비스원 청소년상담복지센터, 이마트 천안점의 따뜻한 나눔으로 청소년 장학금 지원",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15c1gwYkptLXhHZ2hBRXRvX0FvaXRRSzZDWkNJaHMzU0duN2Y1UGlRV2pjeEZYc0UzZGs0dmxDa1BTbGZEbVgtMGxicGJXVDhiX25WSjE4bzFOMUxVS0dyZHZYU2JDYlhjMlpSUDYwVE9GY28?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "교육·복지",
-      "group": "충청·지역"
-    },
-    {
-      "id": "4568bb09f3935979ae5f",
-      "title": "천안시티FC, 천안충무병원 브랜드데이 개최…승리로 하늘빛 피날레 장식한다",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yTWF6emJmeEdfRjVSOWpJZWNnUHYwUTBvSlZmb2dEMHU0YnhCU1FIaGN5a21KZkV5NUU4ck1YZW84aEh4ZUdGSVBmM2lIZjd0ZEFRYUl5eUhXc3ROOXdidDFXLXlXT0NjMUw0TXdJTDRkWU0?oc=5",
-      "published": "2026-11-24T17:00:00+09:00",
-      "topic": "문화·생활",
-      "group": "충청·지역"
-    },
-    {
-      "id": "4875c38383af7c0ad3a3",
-      "title": "천안서북소방서 최민호 소방장 ‘제8회 소방공무원 세이프(SAFE) 대상’ 수상",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTWF5bktkdjVGd0ZHd2pZZU94bGt6WEZ5WFd6YmFpWGtPWHh5RXAwdkdpVzBWRE9yYXR3QzFWUk9Fc3RSZnJwcGdaVWFod29ES1ZPNDlPYUEtM1MyWWJWWkJDcTlRLTU0QWc?oc=5",
-      "published": "2026-11-24T16:50:47+09:00",
-      "topic": "사건·안전",
-      "group": "충청·지역"
-    },
-    {
-      "id": "0d750047d9bff87ca0d3",
-      "title": "대전노동청·천안지청, 산재 취약지역 '레드존' 합동점검",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3QjBpNzYtZ0ItZ1UwUVFTbG9hcC03YWxXNk90ZjZuN1FLaS1EckhkNXJ3WWdMYjg0em1TbUJxdFZpRWQ1MFRWMHUxSlFHNWxkcFJEVXgyd3dUNmwwQ01RLXg5YUc?oc=5",
-      "published": "2026-11-24T16:47:20+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "822439774e8ede6e82c1",
-      "title": "[천안시체육회장 선거 릴레이 인터뷰] 이기춘 출마 예정자",
-      "source": "천안아산신문",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVVc0R3o0S3k2dENKcGtHcEVET3VLYnFjMTNCOU5nMWhFRGJ5UEhhWFZSd0FNYm9GVmNRVlk4WUJvSlZBOVQxZFM1WmpKX1pKVkhXS0JmbzFDQnhMWDFzSy1EdHo?oc=5",
-      "published": "2026-11-24T16:42:00+09:00",
-      "topic": "문화·생활",
-      "group": "충청·지역"
-    },
-    {
-      "id": "b045cc1cd0b885df4b0b",
-      "title": "장기수 천안시장, 글로벌 스트릿·푸드타운 구상…주민 반대하면 추진 안 해 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LOGpzSFd0Rm5QZVpYWUdEM0VWTXBEN0thMmRCLU9oUjdiOEhhQy1COXVuT1d4UC1MOThxMzE0VjlOWk0?oc=5",
-      "published": "2026-11-24T16:38:30+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "762df658fd62f0251c12",
-      "title": "천안시청소년재단, 공식 마스코트 선정을 위한 시민투표 실시",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VME9zaHBTY3NrMEFSUjBkQkpodXRvZ3h3dTBCRDhZbXFFR2ctZmVSa1dQNElyTXRlNmR6Zm0yN3RwbEZWWTFtUEk4MEJPX2d6Z1V4eDBTUkNyS0JnbWl4ZGwtX1pTZ2d1Njk1QmswU1NuUQ?oc=5",
-      "published": "2026-11-24T16:33:35+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "b5227118e9e86e943eb5",
-      "title": "천안시, 민관 협력 장애인 재활 복지망 조성",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90TnppUGkzazh3UmNTTThsVzFZd1QtM3F0MUVwSzBqX2NBMDRLYkFfMmVyTGJ1Z1pZMEJXa25sTGZnQUhxUkFWdjRlWXpYN2ItZ3ptMlg2WDJpTDFaYW9uM1otdlpJb2tTbmJXVEdnQTVEVGs?oc=5",
-      "published": "2026-11-24T16:32:57+09:00",
-      "topic": "교육·복지",
-      "group": "충청·지역"
-    },
-    {
-      "id": "7792e5f825653c9f2fe9",
-      "title": "천안서북소방서, 최민호 소방장 소방공무원 세이프 대상…1계급 특진",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ES2hqYThHUWNBUzBhbV9BWFBuY2hYcXpobWpmUWJUZUlwWjdUZmlWbXo4dHd0M3pzWnctVzZwelJjYmRia1hTd0w0ME9HYTZuMkRMZEdIWTE0YldpamdsQg?oc=5",
-      "published": "2026-11-24T16:32:51+09:00",
-      "topic": "사건·안전",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "3231e2f127f6a013c1d8",
-      "title": "천안·아산 산업현장 ‘안전관리 구멍’…3년간 감독 없던 제조업체서 위반사항 적발",
-      "source": "녹색경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00d2gySHpTekdpV2lfU1M3bEpNdzdWNjZXTzJsQ1lJbGJZUFBfTzYwcEJrTFU0dWpEUTIyLWJYamRiSWhEOHFvbW1PUWFJZWJ6VGxHaFh1WnUyU0MyVjA5ZF9UN3JaNEU?oc=5",
-      "published": "2026-11-24T16:32:46+09:00",
-      "topic": "경제·개발",
-      "group": "기타 매체"
-    },
-    {
-      "id": "de347826c9078e99e6fb",
-      "title": "[행감] 천안시 정책보좌관 권한·근태·성과 도마…로컬푸드 입지 검토도 관여 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzVGVJRjlRdFc4OVZwWVNLVTQ0YlBwNWM4UTVfOTFpWWpVdTBnVnNSQXpOVmNOamRZdU9CNzQyNUJvbWM?oc=5",
-      "published": "2026-11-24T16:30:57+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "488be4facb16304b430a",
-      "title": "[2026 강소특구] 충남 천안·아산 강소연구개발특구 “미래 모빌리티·전장 발전 청사진 현실로”",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OekhFYllyNXdnWXdxS1J5NGdMSWNrVWRRdUhYdmg4OHhvZDhFTXdRcDNmOFJsWEU5clpYWDVSZXlna0xZSG52aUFta18zTU9NYTRaLVBSX0FwcTNJcWNROVdvemY3a2NDMFROdFhTb9IBZkFVX3lxTE95bnhyQzQ0QUJMTEFEZkNTMXJ3SmVaNFlncUVaVFliZVo5M1VLdXZCY2tOQmVzNzMxQllucEVjVHllMHppelpMN242QXBQQVo2SUIzdkM4VmkzWnFQZXNHWnBxdXlrUQ?oc=5",
-      "published": "2026-11-24T16:10:31+09:00",
-      "topic": "경제·개발",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "496649118591197f42e1",
-      "title": "천안서 '충효예 충청정신 도민설명회'…천안·아산시민 등 100명 참석",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUmdob3JfcUhLWnJ2TEV6LUJ4Mm4zaHByeUxOMF9KMzJHM1BEbGZNV2hZR3RaNjc2UEljZ1Atb0pWVWhlQUtGZnpzeXFGSlZ6aEo2T0xJTW1mY0lLNGdtRg?oc=5",
-      "published": "2026-11-24T15:57:53+09:00",
-      "topic": "기타",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "4c32f5b6e5b0b537a610",
-      "title": "줄이은 천안·아산 산재…노동당국 초강수",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PRHVDTmZDdlY1OG9wR3JuUmhXOTFnWEd6aVNjWDgzWHp5NHZ2WGJLUHBGelJXdlRqT3I5ZHVlVDNudEY3SFZwNnc4aHNSdFpSYzVlcGFnSjVBamNITnFLRGRtZllDRzRldmc?oc=5",
-      "published": "2026-11-24T15:45:55+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "abc59be02a25a117baa1",
-      "title": "천안 지역농산물, 천안 소재 기업 식탁에 오른다",
-      "source": "뉴데일리 충청세종",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53ZWo3ZnJFSmZaa01PUFhUOE5iZmdsLVZGc1FrdW1leWpaREtyWmZvdnBTNmM0OFItT2J1MlYta2R5OGU5eGFaWFZpRlVyVWotaUVIdy1vazBYN21LUXB5UVJuMHRyaTRKMWlnSkhrMURSQlo5MTRvb2xB0gF_QVVfeXFMTVNUa3dnSnBnbVc1S2JYelYzODBJRkVUeWdOSTdFMWpTM1Q4bUdLSWhyTUFBWHItbXlXenZkOXZqQTFydVE0NmRObGw1VWkyOVBOU0hfeTFLaTJwbEZwekxnWG5TVy0wN2U1REJ6M2l5TUg1WjVLUWZhNXN4NG5XYw?oc=5",
-      "published": "2026-11-24T15:43:00+09:00",
-      "topic": "경제·개발",
-      "group": "기타 매체"
-    },
-    {
-      "id": "04536868043572336902",
-      "title": "천안시-배달의민족, ‘다회용기 스마트 세척센터’ 구축",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WN2lKSkNGandnRmFBS1k3T2dnVEhySXNqSUtmeDJYaGRjdEV0MGtJalpnWjhfR1hudlRFdnBuSkItc2syRUl0Rk9fdWVlUnpVTTlWd3ZVQkRVSTJmRFRlZHVkb3FEZWVKLWI5TElXdkRUMEJVMXfSAWZBVV95cUxOZ0ZTY0xNbEZJM2U0M1V0STE5aG1tYzJpS3VIQll1cTZWLTVSUW9wcnVRaHVjNEYxa2RwdUtYUnlnUDJBWWFsZVliUDFRXzRmTHdNLTNvU0FlQmxCZ1h5OXlaQkhpUlE?oc=5",
-      "published": "2026-11-24T15:41:05+09:00",
-      "topic": "기타",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "5c567f74e393ca4b7974",
-      "title": "천안시, C-STAR 인사이트 투어…제조기업-스타트업 연계",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfUFpIc3ZOSDktdnlia29ydG1fVEc5c09DcUxTZ21pcnJMRGJST2lwUHRpZjZrZ3JsUzRKUHJpVUxWZko4NXFDX2ljZXFCNlFCZlE4ZC1WN1NkSU85YllqX9IBeEFVX3lxTE5EcGFVNnEyT216eHA4MVJaUnhXZnJCcjFDTDRXbkVNMUNvSWVXV1FldTR2bkhQbXE5OVVYQnBVbzZGbmIxVlFCWFdKNktoMmtkeVFzbFhJMmthcEc4NGg0ekI5bjlIQnFJeFBMQmZwdE5WMmhIR1d3ZQ?oc=5",
-      "published": "2026-11-24T15:25:58+09:00",
-      "topic": "경제·개발",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "5006043bc029e0cbcda4",
-      "title": "천안시 조직개편안, 시의회 8시간 마라톤 심의 진통 끝 상임위 통과",
-      "source": "세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfTEhvdHZkdktNNTh5MUVEZ09CSWV6UFpEUXFTNGliMzBpQXRiSGxxWDVhbWlEYkU2bGJ3T0h6WXljdGtWeF9jMFhESnVCRWMwY1o3SVh3Um3SAVRBVV95cUxPM05uZ0pVVzI4d3BNYkpOcjRSNUlLQmJIOS1xZUpkREpEZ0JnRlhWbUNvUXJqdkVxX0JOTTN1MlozVUFqUkJFakdZZnpPeUw2LWhrV1A?oc=5",
-      "published": "2026-11-24T15:23:35+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "b9cb5f9df98a3b50a213",
-      "title": "천안시 조직개편안 '136명 증원', 진통 끝에 수정 가결",
-      "source": "충청신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByMUkyZS1LUkp5MEFVTFh5VnNhaVFndk41aThMWTd6VlctTG5hdzdwOHM5Yy1EeFNOaG1nR0hQT0VvUThaWHFhNjFJdjNkWk92bmdOVjBVNVRsREVRdHh3T3JGMms5dVFibzY2cjBB0gFuQVVfeXFMUHIxSTJlLUtSSnkwQVVMWHlWc2FpUWd2TjVpOExZN3pWVy1MbmF3N3A4czljLUR4U05obWdHSFBPRW9ROFpYcWE2MUl2M2RaT3ZuZ05WMFU1VGxERVF0eHdPckYyazl1UWJvNjZyMEE?oc=5",
-      "published": "2026-11-24T15:21:55+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "08c0d3d8ef9176c76df7",
-      "title": "천안시 농산물, 기업 급식시장 판로 확대...㈜푸르온서 ‘천안을 맛보다’",
-      "source": "농수축산신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43RTh1V1hTdl9aZ01zM2ZRSjJRanlDLTNoaF95NjdLZXRYY0Y1RDhweXcxbXo4ZC12N2ZnZzJMNXpKTG9XM1YxaTFHcmMzbHJ6eXQwel9UYldocnc5UGExVXJINWN6NkVCeGxwUQ?oc=5",
-      "published": "2026-11-24T15:17:34+09:00",
-      "topic": "행정·정치",
-      "group": "기타 매체"
-    },
-    {
-      "id": "e293313618e614807c0a",
-      "title": "[천안 24시] 천안시, “청소차로 골목길 눈 치운다”…청소 인프라 연계 전국 처음",
-      "source": "시사저널",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WNlhxMkdMVXBQZHRTbFVqcEEtaEpMRkJnYndNRHNpSG5XT1RNN09kc2M5U3FhZWtLbXkwc2Y0VlVoQ1lPNE9GU0ltc2txZlBoeGJwRW1Fd2ZQWW02OWc5N21HTmNFZjFrNXdMQXJjbmxEMU3SAXNBVV95cUxPVjZYcTJHTFVwUGR0U2xVanBBLWhKTEZCZ2J3TURzaUhuV09UTTdPZHNjOVNxYWVrS215MHNmNFZVaENZTzRPRlNJbXNrcWZQaHhicEVtRXdmUFltNjlnOTdtR05jRWYxazV3TEFyY25sRDFN?oc=5",
-      "published": "2026-11-24T15:14:25+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
-    },
-    {
-      "id": "7f100df4cb48cd716ec2",
-      "title": "“수능은 실전! 응원은 김치전!”…천안 청소년들에게 전한 따뜻한 응원 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1Mc0NlMUFVenhkZmFMVER4ZGtyU25NUW04OVNTZk1jM2ZxV0t2S2JBM1dLOHNKaWhmcXY0SEJ4OURYaFk?oc=5",
-      "published": "2026-11-24T15:13:16+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "87d73fcbf8da1e69c5a8",
-      "title": "복지시설에만 배치된 천안 사회복무요원…권오중 시의원 “인력부족 행정기관 배치도 검토해야”",
-      "source": "세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VzB6MGlsRTZ1RGpleGJxdlNKcVQ0QTl5Tl9tTVJMb2JBaDJLdlJwTEx5OFZXVy0yOUdvNjh0R0ROTzdjV0JfWFE0dExMdTlMUGQzS1FxTGXSAVRBVV95cUxNV1BsQUlQREhxODlzNnpvMzZBLV9TSTZvQTYzWURJME15b0pYSWVvODBmeVktNjAxSWNTRm9nbUtndEw3d29Wb2JJd3FPVVhyYkZIZzY?oc=5",
-      "published": "2026-11-24T15:12:43+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "3adf88612737932dee94",
-      "title": "천안 농산물, 공공기관 넘어 기업 식탁으로",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MTVZNEM1SkIzQlpzQ2hJLXppVDVseDYxM0FnMGp4aEZMVFp3LV9yMHYyMk0xUXg2SkE0LUNRQjJWLTZLbS1MR2pzNHdTR3U5VTdodEhuSTNXc08yLXF0bUZlRHZNQ0VWZFE?oc=5",
-      "published": "2026-11-24T15:12:22+09:00",
-      "topic": "경제·개발",
-      "group": "충청·지역"
-    },
-    {
-      "id": "f81d7d8a135af9067ca4",
-      "title": "김철환 천안시의원, ‘당원권 정지 2년’ 중징계 반발…법원에 효력정지 가처분 신청",
-      "source": "세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2YjBoeU9UakNmS2RXWkRZWWJneG1QakhkTGo2M3lwN25ZUjRILUpUNVdYYWJ4TlRmYmJsUjlwVkJlQmdXdWVncGNwajUtQUEtNXdiTmVNN1jSAVRBVV95cUxPWERrYUFWQnFhZWE5R25sTGg2NXJ5eWF6d0ZabUYzRE4xUFlXcFdEVTFsM0lsTU1hQ2ZncWFqazZkejZNWDVwM0xSa0M1d0RRN1dJVk8?oc=5",
-      "published": "2026-11-24T15:10:46+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "dff336b787ec52e0826c",
-      "title": "[행감] 천안·아산 AI 특화 시범도시 6109억원…국비 확보·재정 분담 쟁점 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDRVJNUnNOcVpfTkw3cDVKWTNUQlF5a1M3VlB5R2hLUC1MLWRnZGszTUk2WFlaWkRFek5EUnMwMjNfZ0k?oc=5",
-      "published": "2026-11-24T15:06:59+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "1c18a564fe53038fbf0e",
-      "title": "천안시, 사할린 이주동포 건강증진 프로그램 송년행사 개최",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wMWdpX3hsM0RQWWpUX1BFbHNUZnNXbEpGTV9zenJUV2wtUnZWTVRuQmtGUHlzQmF4cEtNU0FaUGVERVZrZTRzX1lzZ2k5UDZzaHQzVC15bGNtNlNscUR5T3BSNUNJYmZqMlpBTEszV3YyTGc?oc=5",
-      "published": "2026-11-24T14:39:04+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "1febfbd9267a4bc59bf5",
-      "title": "김철환 천안시의회 행보위원장, 국민의힘 당원권 '2년 정지' 중징계",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XeEp4NkFraS1nc0p4TmpoTFMwdjU2bm9mOEVhR0xBcS1oTGVxU0d3dzdpMExMcEdqbXNUSy1uWTF1NExKYkt1V3RWTHpiQzMtWE5jeDBXYzdKWGVISHoxM1dhUWQ3TXRESG5MSnpiUmNzV2tLQjdHMtIBeEFVX3lxTE1XeEp4NkFraS1nc0p4TmpoTFMwdjU2bm9mOEVhR0xBcS1oTGVxU0d3dzdpMExMcEdqbXNUSy1uWTF1NExKYkt1V3RWTHpiQzMtWE5jeDBXYzdKWGVISHoxM1dhUWQ3TXRESG5MSnpiUmNzV2tLQjdHMg?oc=5",
-      "published": "2026-11-24T14:29:33+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "625f48a0bb4e1edce19f",
-      "title": "천안시 조직개편안, 진통 끝 상임위 통과…자료 부실·사전 이전 논란",
-      "source": "굿모닝충청",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcjFtX1NuYWpqcW5TMXN5Q2hrNVhJY19uX3RxQm5oM0R0WUdvd0FSZXlvNzlIdElVT3JveElWXzNrMlM1ZDhoMUpuMVVjRHAwSC02YmkxbDVfRWU2Zkd2ak5yYmlEa0xzU2dtci1veU5pQQ?oc=5",
-      "published": "2026-11-24T14:15:47+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "5596c12d3837026b284b",
-      "title": "[행감] 천안시 긴급복지 예산 부족…자활사업 실효성도 도마 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1zWmFpZTdlVEJ2LWZ1SVF4WlpTWmR2R3dITDhiMlBHbHNOOGo0UjVFQTdSRHhvYVNpVmIxUmpPV2tmUzQ?oc=5",
-      "published": "2026-11-24T14:09:52+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "95d6505838bdcc7a0bae",
-      "title": "천안시 조직개편안, '진통' 끝 상임위 통과…뒷맛은 '글쎄'",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vdDI2MjItMUVZYmthdEE3VnZpdTh0NnpGelVUdVlOSW1RVExfNl9sdmtyaVhyYW40U2NHSnl3NFRYeUFpVXVNeFlvaElKTzh6a0l1X3VRZUp0RjdDMmJkNNIBeEFVX3lxTE55eEs0NU5qUTJZNUpBZXdyVnZrTEhJWXRaWkVhOGx3azVCUlVSdE1sczdWVDNKV25idUZyeHZXOFlvck1qRHZwUThld0NsMk9EaHRFUGl3ZlRIV3lSVUhycFZCeFp2RElHQXBTTEFqa2ZBM290YWZPQw?oc=5",
-      "published": "2026-11-24T14:09:35+09:00",
-      "topic": "기타",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "f63bdbd8d834d5b82e17",
-      "title": "국민의힘 김철환 천안시의원 당원권 정지 2년…법원에 효력정지 가처분 신청",
-      "source": "굿모닝충청",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VN09DMzNyVmdzRmk2aWpUWTJXdElrZ3JpWUlkUTl1UlZzVHRPWTcyVDZjLWE4Qkl0R0N4R3RJalZieUt4cFBXNWJKRV9LZk80RjVyeGxLeFRlX2p4a3lyQUViY01uOU1USGpvLWxTNW9Sdw?oc=5",
-      "published": "2026-11-24T14:09:06+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "6e022ec1a5785690386e",
-      "title": "천안시 대규모 조직개편안, 이틀간 진통 끝 상임위 통과 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBHQmpDN1RXRW9nMndES1Ixb2VMRXQ2NTloNndseGdjbTZ2NF9sR19rOUIzZ3YtdEgtcTc1SzA3MWlEc2s?oc=5",
-      "published": "2026-11-24T14:06:59+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "610d69f19e0b37bcb1c0",
-      "title": "천안시, ‘제22회 기업인의 상’ 시상식…종합대상 ㈜케이엠에프",
-      "source": "충청신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IemRfVF9jQTFxeHE1OTBhdGFfeUx0aTJvOEp1VV95Vm1WU0E0eS1aV0R4QjMzMWdfSERnNGxnTmtUYlJwei0yUEVzNFRlaGs4bWhrMjNfcW5Ca3doZjBaUjhiY3VZZnpUU2fSAW5BVV95cUxNbkNtVTNVYXlvdEdkV2xyRFB6eGJRemRMbVdzT0dUd0JFY1VMN0QyWVBRakc0ZDFMNGpUSGNqRFhwbWZNS1VUXzBTUnljMFRVRFJNLS1aS0c5Z3RPQTFzX20yTXAyempNc3Q0dm1tdw?oc=5",
-      "published": "2026-11-24T14:00:11+09:00",
-      "topic": "경제·개발",
-      "group": "충청·지역"
-    },
-    {
-      "id": "807145fe16cd8b5908f5",
-      "title": "권오중 천안시의원 \"사회복무요원, 꼭 복지시설에만 있어야 하나?\"",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfckVlQUloNFlCMWprZDBRcjh3NC1UMXRjX1NSZHJ6aXR0ODJ2V3FMMWMzWmJOWGt6aGlCSXhmUkNkN18xWk0wZnlFSzZVVDBsQ0ZxM0IyTGdqQkkwMFQ2VdIBeEFVX3lxTFBmcHh1ajBqNmtDSzBpR190OW9wTXZ2N2dManEtWEVMY29lVkRmOXo3QUJWUWkxUmRhN0ozOTVsLXQ1YXNET3lSLUN6amtORWdkRTdwNWpuLW9vdVVwcUJvYk9YQ24yLXFjUXl2eXlWcV9PbDAzX3A5QQ?oc=5",
-      "published": "2026-11-24T13:33:41+09:00",
-      "topic": "행정·정치",
-      "group": "중앙·통신"
-    },
-    {
-      "id": "6c3d456b69bbb1080642",
-      "title": "천안시 C-STAR 인사이트 투어",
-      "source": "대전일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lLW1UcXRIenJGREgtRDF6TV85ZU9WX00tenJ5bDYxXzJ6N2lpZGZCZWthQ3hfbDFYT09peHJiVUhuRjhDcUp6eEcyTmhvVkswMWRHRHF4T1gzS0FnSEZwR0tNT1J3eUNVYThCSVA1d9IBc0FVX3lxTE1BZHdQZml3M1ZESEZwdUNrUjdaZUhyR2huZVFNdWl6VHRoM3JxZVNZMXVHRjUydGxTOC02VWJZUWl3RlFYZFhrMlROMlg5bWJ1VUg4RTRtdmVYYkZZdEV6T3NPdlo4T2tWLWdEdWJLcmtVR0E?oc=5",
-      "published": "2026-11-24T13:18:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "e236415fea2b0d1f4609",
-      "title": "천안 목천 동학 유산, 창작연극으로 되살아났다",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Sb21VdUg5S1pxT196UE9SZmtaZTNaODAtT2lXS0Rwc25UeEtrMFdwMjd6TnFSMGU0dHlZd2FKSi12S3FaalV2TTVfay1hZmM4cmNob3UyV1VNTThxUktSdUpNa0NjWHp3LWc?oc=5",
-      "published": "2026-11-24T13:15:37+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "fa8647264a1d850538ea",
-      "title": "[천안 24시] 천안시의회 노종관 시의원, 국내외 반출 문화유산 환수 지원 근거 마련",
-      "source": "시사저널",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ITThtcThzTXBoY1YxUS1HRGhCVVRpNzk5RXJIV3VNNkl6bGNzZU5VRGV6ZmpqZXg2UUs1NHhyeDllUEdFUGNnMVNJaHVLaWxSeTdFbTJITmRHaXhtaEFvc3ZhMTdPTURRZDBmMDczVElhaEHSAXNBVV95cUxOSE04bXE4c01waGNWMVEtR0RoQlVUaTc5OUVySFd1TTZJemxjc2VOVURlemZqamV4NlFLNTR4cng5ZVBHRVBjZzFTSWh1S2lsUnk3RW0ySE5kR2l4bWhBb3N2YTE3T01EUWQwZjA3M1RJYWhB?oc=5",
-      "published": "2026-11-24T12:21:34+09:00",
-      "topic": "행정·정치",
-      "group": "기타 매체"
-    },
-    {
-      "id": "0308d90b4c855ed70fcd",
-      "title": "천안동남소방서, 전기자동차 화재 예방 안전수칙 준수 당부",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxNTNHN2JCTmlqWWVibnRhZGpYZFhpNmdoaGg4OWVGUmFrYmRiZnJpX05OdnRBUEVUY3dlMDk0aFc4dWJJM2hROGZLOWo5Nlh4am04emNZVXpEX3dpMmtuWGMzLTEwWXRqazYwYzZ5STZVT3M?oc=5",
-      "published": "2026-11-24T11:56:49+09:00",
-      "topic": "사건·안전",
-      "group": "충청·지역"
-    },
-    {
-      "id": "de79179a9211f907789c",
-      "title": "천안시, 고액 체납자 고가 차량 강제 점유·공매 추진",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43eUd4cTNQRnVxcDkwWjhKbWtQS2xXY01LZWIzVk5iV2NNenhuc2h5YWE2a19vSEhMenVVN21zN3VHN0VLVnJINmZuY1gxSnFyNHZXUmZpN2J4UXRHODhHLVFudGhWdEVoYnZwN0o0bVpMQQ?oc=5",
-      "published": "2026-11-24T11:56:10+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "c5144e4f6df18793c10e",
-      "title": "순천향대천안병원, 근로복지공단 ‘상생형 공동직장어린이집’ 지원대상자 선정",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUeS1hMHkwb0RBVUU5a21GUUEwT3VZNkJFLS05bW1LMWxLYU83WUl5UTAyVEIwNjRLRDFtbUdxRTVSU01rX3o1OXBGdHl6OFJJSTBqQjA4MnJrR0dxa3BjTFh2endNNVAtenc?oc=5",
-      "published": "2026-11-24T11:52:42+09:00",
-      "topic": "교육·복지",
-      "group": "충청·지역"
-    },
-    {
-      "id": "404856f54102044bc516",
-      "title": "천안시, 한파 대비 취약계층 6천여 명 찾아간다",
-      "source": "천안아산신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpOUtIaF9CQ3BpYnJYa21kclFkcE9jLThuTXUxVms3OGJQYzdTOHZVRWd5S0ozcWIxanFsVEJZa3FiUUN3Vko0R2lyMGZXM0wxV251VktHV3VBaTd5X05xUHhpaw?oc=5",
-      "published": "2026-11-24T11:52:08+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "1deee1f0de99e99d7176",
-      "title": "[천안TV 역사탐방] 직산현관아, 400년 역사의 숨결 > 뉴스",
-      "source": "천안신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03dkE1YnNRSjQ2aEdoTmY5TWpkRm11eUUxRGpWd0dEN1hvZEVwNDJfbmctajRfcHhUYjVoZWpfWlVNaHc?oc=5",
-      "published": "2026-11-24T11:47:28+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "043437e959b76038f98e",
-      "title": "천안시, ‘노란우산공제 가입장려금’ 내달 18일까지 신청 접수",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3ekVaM3JWLUxON3pfb3M2cjltZ01QVGhGdENnQmlFVTlKeW5rQUNCaFRmdGVjdEdGaXhpbzJRTUxvUzlHSXNJaE44aHFfQkNkSVBfYkNLbkhocU5zYWhoeUVaUnBJNjdfcGc?oc=5",
-      "published": "2026-11-24T11:46:42+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "0239c65562ac1d39d273",
-      "title": "천안 제조기업·스타트업, 기술혁신 손잡았다",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zM0N3MkY1RVVpUEZWRU1aSEg5a0JrYjh0NFR5ZGNZZU9UbGViYmpySzRXWjFic25mQ0tGclQ3Njg2V1lEMVZycTlyUGVoZ2kxUTY0WldOTHBZb0FjVzhaZV82blNUNE81M0E?oc=5",
-      "published": "2026-11-24T11:46:42+09:00",
-      "topic": "경제·개발",
-      "group": "충청·지역"
-    },
-    {
-      "id": "89f69faa3c884a626397",
-      "title": "천안 곳곳에 번지는 겨울 온정 ··· 김장김치부터 성금까지 나눔 잇따라",
-      "source": "금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9leTR5dGJHUF9tLVJPQzdZT1Vicmd0QnY0OEJ5dEV4OHBWTW4yYnZiZ2kxamMtZDRPTUd4RzJ0eENXajJUWHZJdXlBOWhGem44YjVGOHJCcnFmMFcyNE9KUUxSNnVsd2tHaEE?oc=5",
-      "published": "2026-11-24T11:46:42+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "ad3a5caa8a337f32ffb6",
-      "title": "천안시, 12월 1일부터 통학용 시내버스 125번 노선 신설",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpSE5xamlkQUlPVTJBNVk5U2FUb21mZEJQNHpjZVJ1YUE4V2FPRVg2Mm9qUml5RTVQRUdVdVNfQ2tOXzhtOURQRkpQcVNzTVB2VS1VQkVaUDQySnpyOXVtTXF2bUxNX2EyV01Waw?oc=5",
-      "published": "2026-11-24T11:35:30+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "eb60f1b78d5eea76c970",
-      "title": "[인터뷰] 한남교 천안시체육회장 후보 \"'활력넘치는 스포츠도시, 건강한 천안시민' 실현해 나갈 것\"",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MYXhqdUw2LUdVeTVJMDRiTjdPeW1oUGVveHE4WWozLXRFbVR2U2llc1VLbXNSVUJxTFQtaDJ3QWdfYl9QaFFaQkNtWHc3SEFKbExWN3BjWi10cGszczJYbGVTejlzMzVOazFhMg?oc=5",
-      "published": "2026-11-24T11:34:56+09:00",
-      "topic": "문화·생활",
-      "group": "충청·지역"
-    },
-    {
-      "id": "f4fc506b899d85efd795",
-      "title": "천안 직산·업성동 학생들 등굣길 편해진다",
-      "source": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FLVJadVBtcDRxRmU4ajNlTnZEZkFZZVpUeWFZVXFVeGE5Y0pMSjdUOVA3N0VySlROUC02OFdpSUN1WHVRQWw0a3dfd0lsc2FGTVNEN0NKX0xTSFI5eV9OdFp3STQzV25mZlVvSkhn?oc=5",
-      "published": "2026-11-24T11:25:36+09:00",
-      "topic": "교육·복지",
-      "group": "기타 매체"
-    },
-    {
-      "id": "e40da5627730776c6611",
-      "title": "천안시, 학생 통학편의 위해 시내버스 노선 일부 개편",
-      "source": "충청뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3aGUwWWczVFJJLVVKM2tIQkxkUGtyQmtxc2ktZFUybks2ajJZX0N5MjI5QXl4TWVvek5mNjVqMFVtOXNIZGhyY2pxWEtsbjdzMnZIUk9lUzlURG03ZkxNeUU5ZDY3SEhKaFRRRQ?oc=5",
-      "published": "2026-11-24T11:21:40+09:00",
-      "topic": "교육·복지",
-      "group": "기타 매체"
-    },
-    {
-      "id": "d6b7fe7f679ae19a09ac",
-      "title": "천안시, 청소차량 활용 이면도로 제설작업 시스템 가동",
-      "source": "C뉴스041",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE40QktyaFBWbk12VkZhS2NMUWhWWHllM3NOczhsZG42OXJQN25xdFJ6VV9TSmxIN3g1d1BFb0hybjd6ZUt5?oc=5",
-      "published": "2026-11-24T11:18:00+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "48dd9fbe9d40920ceb5a",
-      "title": "천안시, 청소차량·환경미화원 투입해 이면도로·골목길 제설 가동",
-      "source": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83anNVNnpGaDVkTkxFeVV2Slc2aHlELWZCNzdkMXR5bVl5RHFXU29GVjVtVlV0dk1oQUtnaHlMTGhGOFl1SWc1cmt2NktXNDFTRXg2OWE5S19BdXBJMG9TbGFaS2R6akdlaVNtenAxT1JlczA?oc=5",
-      "published": "2026-11-24T11:14:13+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "077e9f5079df12e8b672",
-      "title": "천안동남소방서, 전기자동차 화재 예방 안전수칙 준수 당부",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LeldZUlNfLThOazlSYmNqblptZVBSbEFWSDhGb0JDRGVlTkZKQ0dLdkEtMDRCcWMzVU9LeDNKWDdxNjVkRDJkVllJY09TSnFwWmJKUXFIWXVmSHYwMW5CczRuQzE?oc=5",
-      "published": "2026-11-24T11:13:53+09:00",
-      "topic": "사건·안전",
-      "group": "충청·지역"
-    },
-    {
-      "id": "c1b2f3c8778dea2ebbe2",
-      "title": "대전노동청장·천안지청장 합동점검, 노동감독관 일제점검 실시",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FdEwtbGN4WnF2Q0p6ZGNzWkJkUDRkZ212UXlNOWpyR0wzYnAwdUpaLWtYcTVYLUdCVkhOYXZIWnlyTXJuSTVaQm9oYmF5MDRjOXZwdXJvdVVRd1FiWnRKX2xVY3o?oc=5",
-      "published": "2026-11-24T11:12:51+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "38c6b3f3525dbc50054f",
-      "title": "순천향대천안병원, 근로복지공단 '상생형 공동직장어린이집' 지원대상자 선정",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BNnBqeXZRSU12UUY2X2JjTmVhMjhKYkdiRmozZ3AtaGlzQUh4VGRFQml4Y3h3TUhjX0xLVEVFMkRfMmVnS21kMllPaV9PUVZwcFJXTmpZQ3VybWx0YUNUZTk3T0M?oc=5",
-      "published": "2026-11-24T11:12:18+09:00",
-      "topic": "교육·복지",
-      "group": "충청·지역"
-    },
-    {
-      "id": "c81a13c1bfa67d2ed45e",
-      "title": "천안서북소방서, 산불 대비 '이동수단·대피장소·지참물' 행동요령 당부",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15bHZpNWROb0ZuejBVLVctQ0lNclNXYXlOZ2poUlNSOWxFS012aFVnY09ubTMzSXlseGxxQTdjSndTS2JSRW40cVRLZWEtWTdOZ2ZiQWhKMEMxajN6T1lRaExxOEw?oc=5",
-      "published": "2026-11-24T11:00:50+09:00",
-      "topic": "사건·안전",
-      "group": "충청·지역"
-    },
-    {
-      "id": "716c8bee9ded9462f990",
-      "title": "천안시, 12월 18일까지 '노란우산공제 가입장려금' 신청 접수",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10QjRTV1c2MkNMQVZhMXBabmVDdnVqc3V5MUxyZXBpaENWNm5BYTJBU250RGF4TG5iSDRIZHB5VkNZTm1OeHBMWW9FTUE3WTFvNlpjOUtGcVlmYmhtbDFRNWd3bnQ?oc=5",
-      "published": "2026-11-24T10:58:47+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "e3cc6f0e3a27249dc06d",
-      "title": "천안시, 고액 체납자 고가 차량 강제 점유·공매 추진",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rSlJPbWVzSHl0MTNybFdpOVFmMC15TXJVY0lxbkRMQWFxRk5ZZmxBWmlJNXZGT3BXdmtZQlpBam1CdndFRnFORlJZOXByRHNuZWNiUWRJVnFwSVptVlNIOEJsRi0?oc=5",
-      "published": "2026-11-24T10:58:19+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "862808749beac8b914e6",
-      "title": "천안시, 청소차량·환경미화원 투입해 이면도로·골목길 제설 가동",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hNTAyZWNIeU1UeFd2U2JnX1AwM2tTYndQeFdCbmhXZVVQcDNXVWF2XzFoalJEY0o5UTg3TGoyY25KQmJHeGtxZk1xUlBvcjNvcHBoN3ZUWW5wN2VCaFRlWFdBamQ?oc=5",
-      "published": "2026-11-24T10:58:06+09:00",
-      "topic": "기타",
-      "group": "충청·지역"
-    },
-    {
-      "id": "7a8354583940e12ed86b",
-      "title": "노종관 천안시의원, 문화유산 보호·환수활동 지원 근거 마련",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MZ2ZkZU45dTBrMGVfRm5MQ1dnMEdqOUlXc1BEdlkyclV4RXdIY1hiVHBYdDVmSlg1ZXNLaTE5cHZzYlZ5V2lUMWNqU3ZDWDRneVBXY210RndBQUNGUWFBVkdPVkY?oc=5",
-      "published": "2026-11-24T10:57:45+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "c17e50eda4a147870462",
-      "title": "복아영 천안시의원 대표발의 '천안시 농업인의 상' 청년농업인 부문 신설 상임위 통과",
-      "source": "중도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nOVBKcUE4MDBlWTltVTFQYlNmLUk3Ni1TQXNFbXNjdW5PcEdob2FFVmc1OFgzNi1LaFNoWFRaZzBhNXpYMVFYZVJRNVAxTHMyLW1zRmI2TEtTYlNMWVk3ZkJjOHpjQno2bG43Zw?oc=5",
-      "published": "2026-11-24T10:57:24+09:00",
-      "topic": "행정·정치",
-      "group": "충청·지역"
-    },
-    {
-      "id": "f979e241ccb60c7d484f",
-      "title": "천안 스타트업·투자사, 지역 제조 현장서 시제품 양산 방안 모색",
-      "source": "유교신문",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySHFDUThoZi1jX3JVZ1NwM1l2ZEpWdXV2Mm5UNnh6ZzF0eUVMZEgwSDdMSUVDMXZFVjhaMm81YllLWXctT3JXckE3VEtsZWk4cmhaelhVTzhleFdkM25uMQ?oc=5",
-      "published": "2026-11-24T10:33:45+09:00",
-      "topic": "경제·개발",
-      "group": "기타 매체"
-    },
-    {
-      "id": "3d4dad5a5e3c3cf9ffff",
-      "title": "'더샵 천안라크원' 견본주택, 사흘간 1만4000명 몰려",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14S0ZTelRiaXp3LVh2blROU0Z3ZHc0ZDBlRVRwOTBvQzR4SWpsVmJLVWJYeV9mYWtaN296UXNCNjhSd3lXOTh6ai1qRDgyZw?oc=5",
-      "published": "2026-11-24T10:33:38+09:00",
-      "topic": "기타",
-      "group": "기타 매체"
     }
   ]
 }
