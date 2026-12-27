@@ -1,16 +1,29 @@
 {
   "koreaKr": {
-    "status": "ok",
-    "lastAttempt": "2026-12-26T20:06:23+09:00",
+    "status": "failed",
+    "lastAttempt": "2026-12-27T10:43:28+09:00",
     "lastSuccess": "2026-12-26T20:06:23+09:00",
     "period": {
-      "start": "2026-12-16",
-      "end": "2026-12-26"
+      "start": "2026-12-17",
+      "end": "2026-12-27"
     },
     "agenciesTotal": 57,
-    "agenciesChecked": 57,
-    "agenciesFailed": 0,
+    "agenciesChecked": 0,
+    "agenciesFailed": 3,
     "newItems": 0,
-    "errors": []
+    "errors": [
+      {
+        "agency_id": "moip",
+        "error": "GET 실패: https://www.korea.kr/briefing/pressReleaseList.do?repCodeType=&repCode=A00039&srchWord=&pageIndex=1&startDate=2026-12-17&endDate=2026-12-27&period= (<urlopen error timed out>)"
+      },
+      {
+        "agency_id": "msit",
+        "error": "GET 실패: https://www.korea.kr/briefing/pressReleaseList.do?repCodeType=&repCode=A00033&srchWord=&pageIndex=1&startDate=2026-12-17&endDate=2026-12-27&period= (<urlopen error timed out>)"
+      },
+      {
+        "agency_id": "mois",
+        "error": "GET 실패: https://www.korea.kr/briefing/pressReleaseList.do?repCodeType=&repCode=A00031&srchWord=&pageIndex=1&startDate=2026-12-17&endDate=2026-12-27&period= (<urlopen error timed out>)"
+      }
+    ]
   }
 }
