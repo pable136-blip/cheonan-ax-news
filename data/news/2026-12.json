@@ -177,6 +177,54 @@
     "newsId": "156795506"
   },
   {
+    "id": "42b836a3820252a1",
+    "agency_id": "nda",
+    "title": "한국데이터원 설립 본격화, 관계기관 실무협력 착수",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795594",
+    "published": "2026-12-28",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "한국데이터원 설립 본격화, 관계기관 실무협력 착수  - 한국통계정보원·한국통계진흥원 통합을 위한 세부방안 수립 착수  - 조직·인력·재정·통합시스템 등 주요 분야별 검토체계 마련  국가데이터처(처장 안형준)는 12월 28일(월) 한국통계정보원 및 한국통계... 2026-12-28 국가데이터처",
+    "subtitle": "",
+    "tier": "accepted",
+    "matched": [
+      "데이터"
+    ],
+    "reason": "제목의 인접 키워드로 AX 밀접 판정",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-28T22:16:06+09:00",
+    "topics": [
+      "data"
+    ],
+    "primary_topic": "data",
+    "newsId": "156795594"
+  },
+  {
+    "id": "2a4cb138bf5e515a",
+    "agency_id": "saemangeum",
+    "title": "새만금개발청, '새만금 AI 특화 시범도시' 실행 방안 구체화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795610",
+    "published": "2026-12-28",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "새만금개발청  , '  새만금  AI  특화 시범도시  '  실행 방안 구체화  -  2027  년  AI  특화 시범도시 협의체 운영 방안 논의  □  새만금개발청  (청장 문성요)  은 새만금을 대한민국 대표  'AI 특화 시범  도시  '  로 조성하기 위해  12  월  28  일 관계기관 회의 ... 2026-12-28 새만금개발청",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-28T22:16:06+09:00",
+    "topics": [
+      "other"
+    ],
+    "primary_topic": "other",
+    "newsId": "156795610"
+  },
+  {
     "id": "1cb00b64c4b718cf",
     "agency_id": "mcst",
     "title": "2027년 '인공지능', '취향', '관계', '가족', '건강', '경제생활', '케이-컬처' 등 7대 사회문화 흐름 전망",
@@ -199,6 +247,31 @@
     ],
     "primary_topic": "public",
     "newsId": "156795464"
+  },
+  {
+    "id": "14c24600c16eb9b4",
+    "agency_id": "fsc",
+    "title": "불법 가상자산 취급업자(특금법상 미신고 가상자산사업자)에 대한 수사의뢰(DAXA, 9건) 및 접속차단(9건) 요청",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795624",
+    "published": "2026-12-28",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "금융위원회  금융정보분석원  (원장: 이형주, 이하 'FIU')  은 금일 오전  디지털자산거래소 공동협의체  (이하 'DAXA')  가 수사의뢰한  불법 가상자산 취급업자  (특금법상 미신고 가상자산사업자)  9건  *  에 대해  방송미디어통신심의위원회  (이하  '방미심위')  에 인터넷 사이트의 ... 2026-12-28 금융위원회",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AX"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-28T22:16:06+09:00",
+    "topics": [
+      "data",
+      "law"
+    ],
+    "primary_topic": "data",
+    "newsId": "156795624"
   },
   {
     "id": "823f1e55536bae3c",
