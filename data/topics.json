@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:59:33+00:00",
+  "updated": "2026-12-30T12:05:23+00:00",
   "topics": [
     {
       "id": "genai",
@@ -142,7 +142,7 @@
       "talent": 16,
       "law": 0,
       "security": 11,
-      "public": 1,
+      "public": 2,
       "diplomacy": 0,
       "other": 0
     },
@@ -150,7 +150,7 @@
       "genai": 2,
       "agent": 5,
       "physical": 4,
-      "industry": 7,
+      "industry": 8,
       "data": 10,
       "infra": 6,
       "smartcity": 0,
@@ -164,23 +164,23 @@
     },
     "msit": {
       "genai": 17,
-      "agent": 14,
+      "agent": 15,
       "physical": 32,
-      "industry": 54,
+      "industry": 55,
       "data": 34,
-      "infra": 71,
+      "infra": 72,
       "smartcity": 0,
       "startup": 68,
       "talent": 92,
       "law": 50,
       "security": 35,
       "public": 50,
-      "diplomacy": 46,
-      "other": 35
+      "diplomacy": 47,
+      "other": 36
     },
     "mois": {
       "genai": 1,
-      "agent": 8,
+      "agent": 9,
       "physical": 2,
       "industry": 2,
       "data": 11,
@@ -230,7 +230,7 @@
       "genai": 1,
       "agent": 1,
       "physical": 35,
-      "industry": 67,
+      "industry": 68,
       "data": 5,
       "infra": 12,
       "smartcity": 0,
@@ -244,7 +244,7 @@
     },
     "mss": {
       "genai": 0,
-      "agent": 0,
+      "agent": 1,
       "physical": 1,
       "industry": 42,
       "data": 1,
@@ -900,7 +900,7 @@
     },
     "pipc": {
       "genai": 1,
-      "agent": 2,
+      "agent": 3,
       "physical": 1,
       "industry": 0,
       "data": 9,
@@ -1013,19 +1013,19 @@
   },
   "totals": {
     "genai": 79,
-    "agent": 55,
+    "agent": 59,
     "physical": 195,
-    "industry": 270,
+    "industry": 273,
     "data": 269,
-    "infra": 155,
+    "infra": 156,
     "smartcity": 20,
     "startup": 209,
     "talent": 485,
     "law": 219,
     "security": 188,
-    "public": 332,
-    "diplomacy": 225,
-    "other": 173
+    "public": 333,
+    "diplomacy": 226,
+    "other": 174
   },
   "quarters": {
     "2025-Q3": {
@@ -1109,23 +1109,23 @@
       "smartcity": 5
     },
     "2026-Q4": {
-      "diplomacy": 19,
+      "diplomacy": 20,
       "physical": 68,
       "smartcity": 4,
       "talent": 108,
       "data": 73,
-      "other": 94,
+      "other": 95,
       "security": 60,
-      "industry": 80,
-      "public": 66,
-      "agent": 18,
+      "industry": 83,
+      "public": 67,
+      "agent": 22,
       "genai": 25,
       "law": 17,
-      "infra": 18,
+      "infra": 19,
       "startup": 10
     }
   },
-  "newsTotal": 2874,
+  "newsTotal": 2885,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",

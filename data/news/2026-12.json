@@ -25,6 +25,54 @@
     "newsId": "156795928"
   },
   {
+    "id": "e379d367c96be014",
+    "agency_id": "msit",
+    "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796077",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시 관련 보도자료 내용입니다.  자세한 내용은 첨부파일을 참고하시기 바랍니다.  ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다. 2026-12-30 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "infra"
+    ],
+    "primary_topic": "infra",
+    "newsId": "156796077"
+  },
+  {
+    "id": "da87681971286161",
+    "agency_id": "motie",
+    "title": "전 산업단지의 M.AX 확산을 위해정부·기관·대학이 함께 뛴다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796092",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "전 산업단지의  M.AX  확산을 위해  정부  ·  기관  ·  대학이 함께 뛴다  산업부  ,  산단공  ·  한국공학대와 제  2  차 산업단지  AX  분과회의 개최  AX  실증산단 확대  , 1  사  -1  교수  M.AX  전담제 등 계획 공유 및 협력... 2026-12-30 산업통상부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AX"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "industry"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156796092"
+  },
+  {
     "id": "c55962305ff3024d",
     "agency_id": "mafra",
     "title": "100년 만의 쌀 검사 혁신, AI로 낱알 판독 5~10초 만에 끝낸다.",
@@ -73,6 +121,32 @@
     "newsId": "156795942"
   },
   {
+    "id": "8ed39520c7319c5a",
+    "agency_id": "mois",
+    "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- ➊상담사 응대요령, ➋상담 노동자 보호조치와 함께 ➌AI에이전트 이용자 권고사항 및 서비스 개발·운영사 준수사항 제시  -'상담사의 업무 자율성'을 최대한 존중하고, AI에이전트 응대에 필요한 '상담 노동자 보호조치'를 강구할 수 있도록 기준 제시  - 가이드라인을 참고하여 기관별 특성에... 2026-12-30 행정안전부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "에이전트"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "agent",
+      "public"
+    ],
+    "primary_topic": "agent",
+    "newsId": "156796022"
+  },
+  {
     "id": "8c21050616249fc6",
     "agency_id": "molit",
     "title": "공항에선 로봇이 주차하고, 재난현장엔 병원이 찾아간다",
@@ -96,6 +170,179 @@
     ],
     "primary_topic": "physical",
     "newsId": "156795976"
+  },
+  {
+    "id": "840bd0fb6233c514",
+    "agency_id": "pipc",
+    "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796008",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "- ➊상담사 응대요령, ➋상담 노동자 보호조치와 함께 ➌AI에이전트 이용자 권고사항 및 서비스 개발·운영사 준수사항 제시  -'상담사의 업무 자율성'을 최대한 존중하고, AI에이전트 응대에 필요한 '상담 노동자 보호조치'를 강구할 수 있도록 기준 제시  - 가이드라인을 참고하여 기관별 특성에... 2026-12-30 개인정보보호위원회",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "에이전트"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "agent",
+      "public"
+    ],
+    "primary_topic": "agent",
+    "newsId": "156796008"
+  },
+  {
+    "id": "80f31dbedce1bc3a",
+    "agency_id": "msit",
+    "title": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796078",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화 관련 보도자료 내용입니다.  자세한 내용은 첨부파일을 참고하시기 바랍니다.  ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다. 2026-12-30 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "other"
+    ],
+    "primary_topic": "other",
+    "newsId": "156796078"
+  },
+  {
+    "id": "75a7a557c55a4653",
+    "agency_id": "msit",
+    "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, '대체불가 대한민국' 실현에 속도",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796076",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, '대체불가 대한민국' 실현에 속도 관련 보도자료 내용입니다.  자세한 내용은 첨부파일을 참고하시기 바랍니다.  ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다. 2026-12-30 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "diplomacy"
+    ],
+    "primary_topic": "diplomacy",
+    "newsId": "156796076"
+  },
+  {
+    "id": "5caeb4b9385a8a1c",
+    "agency_id": "mss",
+    "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796081",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "정부는 12월 30일「공공분야 AI에이전트 전화상담 긴급 가이드라인」(이하 '가이드라인')을 관계부처 합동으로 마련하였다고 밝혔다.  이번 가이드라인은 이용자를 대신해 전화를 걸어 문의·예약 등을 처리하는 AI에이전트 서비스가 빠르게 확산되면서, 공공기관 상담 현장의 혼선과 상담 노동자의 부... 2026-12-30 중소벤처기업부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "에이전트"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "agent",
+      "public"
+    ],
+    "primary_topic": "agent",
+    "newsId": "156796081"
+  },
+  {
+    "id": "3ccb671a8cf05a57",
+    "agency_id": "moip",
+    "title": "인공지능 시대 전기 덜 쓰는 '구리 산화물 반도체' 한국이 주도",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796082",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "인공지능 시대 전기 덜 쓰는 '구리 산화물 반도체' 한국이 주도  - 한국, 최근 10년간 특허출원 연평균 증가율 세계 1위 차지 -  - 삼성디스플레이(2위), 삼성전자(5위), LG디스플레이(6위)등 10위권 내 한국 기업 3곳 -  지식재산처(처장 김용선)가 최근 10년('14~'23... 2026-12-30 지식재산처",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "industry"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156796082"
+  },
+  {
+    "id": "27fc9932021ba81a",
+    "agency_id": "msit",
+    "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796036",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련 관련 보도자료 내용입니다.  자세한 내용은 첨부파일을 참고하시기 바랍니다.  ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다. 2026-12-30 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "AI",
+      "에이전트"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "agent"
+    ],
+    "primary_topic": "agent",
+    "newsId": "156796036"
+  },
+  {
+    "id": "22afad4b0a61d523",
+    "agency_id": "msit",
+    "title": "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796035",
+    "published": "2026-12-30",
+    "source": "대한민국 정책브리핑",
+    "collector": "koreakr",
+    "source_domain": "www.korea.kr",
+    "snippet": "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간 관련 보도자료 내용입니다.  자세한 내용은 첨부파일을 참고하시기 바랍니다.  ※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다. 2026-12-30 과학기술정보통신부",
+    "subtitle": "",
+    "tier": "tier1",
+    "matched": [
+      "인공지능"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:00:39+09:00",
+    "topics": [
+      "industry"
+    ],
+    "primary_topic": "industry",
+    "newsId": "156796035"
   },
   {
     "id": "113dc80100fa3867",
@@ -508,6 +755,31 @@
     ],
     "primary_topic": "data",
     "newsId": "156795748"
+  },
+  {
+    "id": "fc5d26c8b16948f1",
+    "agency_id": "cheonan",
+    "title": "천안시, 2027년 소셜미디어 서포터즈 위촉…AI 영상, 확산형 신설",
+    "url": "https://www.cheonan.go.kr/bbs/BBSMSTR_000000000030/view.do?nttId=B000000518763Cq6nJ1",
+    "published": "2026-12-28",
+    "source": "천안시 보도자료",
+    "collector": "cheonan",
+    "source_domain": "www.cheonan.go.kr",
+    "snippet": "천안시는 28일 시청 중회의실에서 ‘2027년 소셜미디어 서포터즈 위촉식’을 개최했다.",
+    "subtitle": "353명 지원 13.1 대 1 경쟁률…기존 15명에서 27명으로 확대",
+    "tier": "tier1",
+    "matched": [
+      "AI"
+    ],
+    "reason": "제목에 AI 핵심 키워드 포함",
+    "ai_confirmed": true,
+    "first_seen": "2026-12-30T21:03:37+09:00",
+    "topics": [
+      "public"
+    ],
+    "primary_topic": "public",
+    "dept": "미디어홍보팀",
+    "nttId": "B000000518763Cq6nJ1"
   },
   {
     "id": "ecb59e71c13ddf51",
