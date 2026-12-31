@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:53:27+00:00",
+  "updated": "2026-12-31T12:31:57+00:00",
   "topics": [
     {
       "id": "genai",
@@ -168,10 +168,10 @@
       "physical": 32,
       "industry": 55,
       "data": 34,
-      "infra": 72,
+      "infra": 73,
       "smartcity": 0,
       "startup": 68,
-      "talent": 92,
+      "talent": 93,
       "law": 50,
       "security": 35,
       "public": 50,
@@ -232,7 +232,7 @@
       "physical": 35,
       "industry": 68,
       "data": 5,
-      "infra": 12,
+      "infra": 13,
       "smartcity": 0,
       "startup": 8,
       "talent": 9,
@@ -268,7 +268,7 @@
       "smartcity": 0,
       "startup": 4,
       "talent": 84,
-      "law": 8,
+      "law": 9,
       "security": 0,
       "public": 16,
       "diplomacy": 10,
@@ -355,11 +355,11 @@
       "other": 8
     },
     "mcst": {
-      "genai": 4,
+      "genai": 5,
       "agent": 1,
       "physical": 0,
       "industry": 0,
-      "data": 3,
+      "data": 4,
       "infra": 0,
       "smartcity": 0,
       "startup": 4,
@@ -484,7 +484,7 @@
     },
     "mof": {
       "genai": 0,
-      "agent": 0,
+      "agent": 1,
       "physical": 6,
       "industry": 2,
       "data": 3,
@@ -791,7 +791,7 @@
       "agent": 1,
       "physical": 0,
       "industry": 1,
-      "data": 10,
+      "data": 11,
       "infra": 0,
       "smartcity": 0,
       "startup": 2,
@@ -814,7 +814,7 @@
       "talent": 1,
       "law": 0,
       "security": 0,
-      "public": 0,
+      "public": 1,
       "diplomacy": 2,
       "other": 1
     },
@@ -1012,18 +1012,18 @@
     }
   },
   "totals": {
-    "genai": 79,
-    "agent": 59,
+    "genai": 80,
+    "agent": 60,
     "physical": 195,
     "industry": 273,
-    "data": 269,
-    "infra": 156,
+    "data": 271,
+    "infra": 158,
     "smartcity": 20,
     "startup": 209,
-    "talent": 485,
-    "law": 219,
+    "talent": 486,
+    "law": 220,
     "security": 188,
-    "public": 333,
+    "public": 334,
     "diplomacy": 226,
     "other": 174
   },
@@ -1112,23 +1112,23 @@
       "diplomacy": 20,
       "physical": 68,
       "smartcity": 4,
-      "talent": 108,
-      "data": 73,
+      "talent": 109,
+      "data": 75,
       "other": 95,
       "security": 60,
       "industry": 83,
-      "public": 67,
-      "agent": 22,
-      "genai": 25,
-      "law": 17,
-      "infra": 19,
+      "public": 68,
+      "agent": 23,
+      "genai": 26,
+      "law": 18,
+      "infra": 21,
       "startup": 10
     }
   },
-  "newsTotal": 2885,
+  "newsTotal": 2894,
   "topTopic": {
     "id": "talent",
     "name": "AI 인재·교육",
-    "count": 485
+    "count": 486
   }
 }
